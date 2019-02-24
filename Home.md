@@ -6,5 +6,5 @@ Nybörjare är mycket välkomna. Erfarna/avancerade rollspelare bör inte ha all
 
 Om du är tror att du kan vara intresserad av att spela så läs gärna:
 
-* [[Vad kan du förvänta dig?]]
-* [[Vad förväntas av dig?]]
+* [[Vad du kan förvänta dig]]
+* [[Vad förväntas av dig]]
