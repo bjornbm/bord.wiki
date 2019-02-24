@@ -8,11 +8,11 @@
 
 *   **Vi talar svenska** och håller oss till spelets vokabulär. Vi undviker i möjligaste mån termer och etiketter (exempelvis monsternamn) från andra spel, framförallt engelska sådana (inga ”goblins”, ”fireballs” eller ”XP”). Vänligen rätta mig (SL) när jag bryter mot detta!
 
-*   Du får själv välja om du vill tala om din karaktär i första person (”jag”) eller tredje person (”hen”). Det ”rätta” är det som du är bekväm med.
+*   Ni förväntas vilja ”vinna” i bemärkelsen att överleva, klara uppdraget, öka i nivå, och hitta skattar och bättre utrusning. **Ni förväntas samarbeta** och hålla ögonen på bollen snarare än skapa drama. Söndring och förräderier i alla ära men spar det till ett annat bord. Är du sådan som gillar att smyga iväg från resten av gruppen för att få egentid med SL och känna dig speciell och utvald så är det nog inte heller rätt bord.
 
 *   Vi skiljer inte på [det som du (spelaren) säger och det som din rollperson säger](https://theangrygm.com/through-a-glass-darkly-ic-ooc-and-the-myth-of-playercharacter-seperation/), utan antar att allt du (spelaren) säger också uttrycks av din rollperson i någon form anpassad till henom och spelvärden. Vi oroar oss heller inte för [meta-spelande](https://theangrygm.com/dear-gms-metagaming-is-your-fault/) utan du får använda de kunskaper du har.
 
-*   Ni förväntas vilja ”vinna” i bemärkelsen att överleva, klara uppdraget, öka i nivå, och hitta skattar och bättre utrusning. **Ni förväntas samarbeta** och hålla ögonen på bollen snarare än skapa drama. Söndring och förräderier i alla ära men spar det till ett annat bord. Är du sådan som gillar att smyga iväg från resten av gruppen för att få egentid med SL och känna dig speciell och utvald så är det nog inte heller rätt bord.
+*   Du får själv välja om du vill tala om din karaktär i första person (”jag”) eller tredje person (”hen”). Det ”rätta” är det som du är bekväm med.
 
 *   Vi är försiktiga med följande teman i spelet och använder/porträtterar dom bara när det är relevant och med god smak. Vänligen påtala när jag (SL) upvisar dåligt omdöme i detta! Om någon vi bordet undanbeder något av dem respekterar vi det.
     -   sexuellt våld och förtyck
