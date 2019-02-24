@@ -9,4 +9,6 @@ Om du är tror att du kan vara intresserad av att spela så läs gärna:
 * [[Vad du kan förvänta dig]]
 * [[Vad som förväntas av dig]]
 
+***
+
 ![Victor Vasnetsov. Dobrynya Nikitich and the Dragon, 1913-1918.](https://upload.wikimedia.org/wikipedia/commons/2/2c/Zmei_Gorinich_%28colour_fixed%29.jpg)
