@@ -13,3 +13,7 @@
 *   Förvänta dig inte komplexa relationsdramer och djuplodande utforskning av era karaktärers känslolivs utveckling över tid. Du är såklart välkommen att rollspela så djupt du vill, men det finns inga inbyggda belöningsstrukturer för det i spelsystemet.
 
 *   Förvänta dig en spelledare som trevar i början och försöker hitta formen.
+
+***
+
+![Victor Vasnetsov. Dobrynya Nikitich and the Dragon, 1913-1918.](https://upload.wikimedia.org/wikipedia/commons/2/2c/Zmei_Gorinich_%28colour_fixed%29.jpg)
