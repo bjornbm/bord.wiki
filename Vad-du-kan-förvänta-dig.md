@@ -16,4 +16,4 @@
 
 ***
 
-![Victor Vasnetsov. Dobrynya Nikitich and the Dragon, 1913-1918.](https://upload.wikimedia.org/wikipedia/commons/2/2c/Zmei_Gorinich_%28colour_fixed%29.jpg)
+![Viktor Mikhailovich Vasnetsov, After Igor Svyatoslavich's fighting with the Cumans, 1880](https://upload.wikimedia.org/wikipedia/commons/6/6f/Igorsvyat.jpg)
