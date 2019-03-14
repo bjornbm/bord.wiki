@@ -2,7 +2,9 @@ Det här är den provisoriska hemsidan/wikin för ett [öppet rollspelsbord](htt
 
 Regelsystemet är hemmasnickrat. Vi kör en snabb introduktion medan vi skapar karaktärer och fyller i detaljer under spelets gång/efter behov.
 
-Nybörjare är mycket välkomna. Erfarna/avancerade rollspelare bör inte ha alltför höga förväntningar; målet är inte i första hand att skapa en särskilt unik eller djup upplevelse utan snarare att göra det praktiskt och enkelt att spela. Räkna också med att jag (spelledaren) kommer att treva i början medan jag försöker hitta formen.
+Nybörjare är mycket välkomna. Läs gärna en [[kort introduktion till rollspel]] om du inte är bekant med bordsrollspel sedan tidigare, eller läs [Wikipedias sida om rollspel](https://sv.wikipedia.org/wiki/Rollspel).
+
+Erfarna/avancerade rollspelare bör inte ha alltför höga förväntningar; målet är inte i första hand att skapa en särskilt unik eller djup upplevelse utan snarare att göra det praktiskt och enkelt att spela. Räkna också med att jag (spelledaren) kommer att treva i början medan jag försöker hitta formen.
 
 Om du är tror att du kan vara intresserad av att spela så läs gärna:
 
