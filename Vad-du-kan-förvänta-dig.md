@@ -16,4 +16,4 @@
 
 ***
 
-![Viktor Mikhailovich Vasnetsov, After Igor Svyatoslavich's fighting with the Cumans, 1880](https://upload.wikimedia.org/wikipedia/commons/6/6f/Igorsvyat.jpg)
+[![Viktor Mikhailovich Vasnetsov, After Igor Svyatoslavich's fighting with the Cumans, 1880](https://upload.wikimedia.org/wikipedia/commons/6/6f/Igorsvyat.jpg)](https://commons.wikimedia.org/wiki/File:Igorsvyat.jpg)
