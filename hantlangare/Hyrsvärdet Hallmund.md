@@ -3,3 +3,5 @@ Hyrsvärdet Hallmund kommer från barbarländerna i öster och är inte välkomm
 Han är bra på försvar och dålig på att övertala.
 
 Han är utrustad med ett kortsvärd, en hjälm, 1 dagsranson mat, 1 vaxljus, personlig utrustning och 10 silvermynt.
+
+Tjänstgjorde i [[första expeditionen]] under [[äventyraren Rolim]].
