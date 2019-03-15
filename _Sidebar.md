@@ -1,6 +1,6 @@
 ### Obligatorisk läsning
 
-* [[Hemsidan|Home]]
+* [[Hemsidan|Home]] ([[Home]])
 * [[Vad du kan förvänta dig]]
 * [[Vad som förväntas av dig]]
 
