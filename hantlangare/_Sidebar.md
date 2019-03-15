@@ -16,6 +16,7 @@
 * [[Hyrsvärdet Arryn]]
 * [[Hyrsvärdet Audhild]] (upptagen)
 * [[Hyrsvärdet Corin]] (upptagen)
+* [[Hyrsvärdet Hallbera]]
 * [[Hyrsvärdet Hallmund]] (upptagen)
 
 ### Specialister
