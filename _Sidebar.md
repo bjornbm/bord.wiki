@@ -13,9 +13,11 @@
 * [[Äventyraren Rolim]]
 * [[Äventyraren Tialha]]
 * [[Hantlangare]]
+* [[Kyrkogården]]
 
 # Expeditioner
 
-* [[Rykten och uppdrag]]
+* [[Rykten]]
+* [[Uppdrag]]
 * [[Första expeditionen]]
 
