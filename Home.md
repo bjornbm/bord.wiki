@@ -1,4 +1,6 @@
-Det här är den provisoriska hemsidan/wikin för ett [öppet rollspelsbord](http://thealexandrian.net/wordpress/38643/roleplaying-games/open-table-manifesto) i Örebro. Spelvärlden är en pastisch av fantasytroper och spelets fokus ligger på ”grottkrälande” inspirerat av [OSR](https://en.wikipedia.org/wiki/Old_School_Revival)-rörelsen.
+Det här är den provisoriska hemsidan/wikin för ett [öppet rollspelsbord](http://thealexandrian.net/wordpress/38643/roleplaying-games/open-table-manifesto) i Örebro.
+Spelvärlden är en pastisch av fantasytroper och spelets fokus ligger på ”grottkrälande” inspirerat av [OSR](https://en.wikipedia.org/wiki/Old_School_Revival)-rörelsen.
+Läs mer om [[rollpersonerna och spelvärlden]].
 
 Regelsystemet är hemmasnickrat. Vi kör en snabb introduktion medan vi skapar karaktärer och fyller i detaljer under spelets gång/efter behov.
 
