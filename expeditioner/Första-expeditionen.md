@@ -11,7 +11,7 @@ Nionde veckan i Rikets år 785.
 
 # Expeditionens syfte
 
-Att ta itu med [rövarna som härjar längs östra landsvägen](https://github.com/bjornbm/bord/issues/2).
+Att ta itu med [[rövarna som härjar längs östra landsvägen|Rykten#upptagna-rykten]].
 
 # Händelseförlopp
 
