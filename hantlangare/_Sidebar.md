@@ -2,14 +2,14 @@
 
 ### Tjänare
 
-* [[Tjänaren Bryven]]
-* [[Tjänaren Trisbella]]
+* [[Tjänaren Bryven]] (nivå 1)
+* [[Tjänaren Trisbella]] (nivå 1)
 
 ### Vägvisare
 
 * [[Vägvisaren Garda]] (upptagen)
 * [[Vägvisaren Svinulf]]
-* [[Vägvisaren Yri]]
+* [[Vägvisaren Yri]] (nivå 1)
 
 ### Hyrsvärd
 
