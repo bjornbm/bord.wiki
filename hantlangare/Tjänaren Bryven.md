@@ -8,3 +8,8 @@ Han är bra på akrobatik och lönndom och dålig på att slåss.
 
 Han är utrustad med 1 dagsranson mat, 1 vaxljus, personlig utrustning och 13 silvermynt.
 
+
+### Tjänstgöringshistorik
+
+1.  Tjänstgjorde i [[andra expeditionen]] under [[äventyraren Cymbirr]].
+
