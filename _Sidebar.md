@@ -12,8 +12,11 @@
 
 ### Karaktärer
 
+* [[Äventyraren Cymbirr]]
 * [[Äventyraren Rolim]]
+* [[Äventyraren Svinulf]]
 * [[Äventyraren Tialha]]
+* [[Äventyraren Tyrax den hese]]
 * [[Hantlangare]]
 * [[Kyrkogården]]
 
@@ -22,4 +25,5 @@
 * [[Rykten]]
 * [[Uppdrag]]
 * [[Första expeditionen]]
+* [[Andra expeditionen]]
 
