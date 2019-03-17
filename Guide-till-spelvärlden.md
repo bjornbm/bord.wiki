@@ -94,7 +94,7 @@ I gengäld förbinder sig äventyrargillets medlemmar att till friherre Tathor b
 
 # Äventyrargillet
 
-Äventyrargillets medlemmar organiserar tillsammans expeditioner i det okända och delar information och erfarenheter med varandra. På gillets högkvarter har medlemmarna tillgång till gillets arkiv samt kostnadfri mat och sovplats av enklare slag.
+Äventyrargillets medlemmar organiserar tillsammans expeditioner i det okända och delar information och erfarenheter med varandra. På gillets högkvarter har medlemmarna tillgång till gillets arkiv samt kostnadsfri mat och sovplats av enklare slag.
 
 Som medlem i äventyrargillet bär man en hederstitel baserad på sin erfarenhet:
 _fackelbärare_ (nivå 1),
