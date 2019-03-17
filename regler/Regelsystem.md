@@ -1,7 +1,7 @@
 Regelsystemet vi använder är hemmasnickrat.
-Med nya spelare så kör vi en snabb introduktion i början av spelmötet och fyller i detaljer under spelets gång/efter behov.
+Vi kör en snabb introduktion för nya spelare i början av spelmötet och fyller i detaljer under spelets gång/efter behov.
 
-Här kan du ladda hem aktuella version av regler och rollformulär:
+Här kan du ladda hem aktuella versioner av reglerna och rollformuläret:
 
 * [Regler](files/2019-03-16_regler.pdf) (PDF i A7-format med länkar)
 * [Rollformulär](files/2019-03-16_rollformular.pdf) (PDF i A4-format för utskrift, innehåller rollformulär i både A7 och A6)
