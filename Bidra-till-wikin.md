@@ -8,6 +8,8 @@ Exempel på texter du kan bidra med är:
 *   Beskrivningar av platser du besökt
 *   Beskrivningar av personer och/eller monster du stött på
 
+Du kan också bidra genom att [rapportera](https://github.com/bjornbm/bord/issues/new) eller korrigera stavfel, grammatiska fel och dylikt.
+
 
 # Hur du bidrar
 
