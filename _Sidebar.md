@@ -9,6 +9,7 @@
 
 * [[Rollpersonerna och spelvärlden]]
 * [[Guide till spelvärlden]]
+* [[Regler]]
 
 ### Karaktärer
 
