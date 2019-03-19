@@ -14,7 +14,7 @@ Du kan också bidra genom att [rapportera](https://github.com/bjornbm/bord/issue
 # Hur du bidrar
 
 För att kunna bidra till wikin behöver ha ett konto hos GitHub.
-Det är lätt att skapa om du inte redan har ett (använd knappen ”Sign up” högst upp till höger). Därefter måste du be om en invit av SL för att få tillgång till redigeringsprivilegier.
+Det är lätt att skapa om du inte redan har ett (använd knappen ”Sign up” högst upp till höger).
 När du väl har ett konto så kan du hitta Edit-knappar på wiki-sidorna.
 
 För längre texter rekommenderar jag att du skriver i ett lokalt dokument så att texten inte går förlorad ifall att internet/GitHub knasar.
