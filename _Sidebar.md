@@ -28,7 +28,7 @@
 * [[Första expeditionen]]
 * [[Andra expeditionen]]
 
-### Platsbeskrivningar
+### Platser
 
 * [[Ormfolkets gravkammare]]
 
