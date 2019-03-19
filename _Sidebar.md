@@ -30,7 +30,7 @@
 
 ### Platsbeskrivningar
 
-* [Ormfolkets Gravkammare](https://github.com/bjornbm/bord/wiki/Ormfolkets-Gravkammare)
+* [[Ormfolkets gravkammare]]
 
 ### [[Bidra till wikin]]
 
