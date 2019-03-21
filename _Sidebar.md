@@ -19,6 +19,7 @@
 * [[Äventyraren Tialha]]
 * [[Äventyraren Tyrax den hese]]
 * [[Hantlangare]]
+* [[Friherrens skattmästare]]
 * [[Kyrkogården]]
 
 ### Expeditioner
