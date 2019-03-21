@@ -15,7 +15,7 @@ Att undersöka [[en port som blottats av ett jordskred|Rykten]].
 
 # Händelseförlopp
 
-(Återberättat av [[äventyraren Svinulf]].)
+_(Återberättat av [[äventyraren Svinulf]].)_
 
 Gruppen anlände till [[platsen för ryktet|Ormfolkets gravkammare]] och lyckades med hjälp av änterhake välta en av de dörrar porten består av och bryta den på mitten. Svinulf knackade hål på en av lerstatyerna och lösgjorde ett giftigt syramoln som nästan dödade Yri. Cymbirr tvingades använda ett läkande omslag för att rädda henne. En annan staty lyftes ur sin kista ned på marken och lämnades där.
 

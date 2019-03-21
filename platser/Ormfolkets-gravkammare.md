@@ -1,4 +1,4 @@
-(Beskrivning av [[äventyraren Svinulf]].)
+_(Beskrivning av [[äventyraren Svinulf]].)_
 
 Ingången till gravkammaren avslöjades av ett jordskred och kan återfinnas inuti en kulle. Porten är en flera meter hög välvd stenport utsmyckad med ormar, och anses en gång varit ett vackert hantverk men är numera sliten och ful av att ha varit täckt av jord i åratal. Porten är numera förstörd och en av dörrarna sprucken på mitten.
 
