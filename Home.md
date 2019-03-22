@@ -3,7 +3,7 @@ Det här är den provisoriska hemsidan/wikin för ett [öppet rollspelsbord](htt
 
 Nybörjare är mycket välkomna. Läs gärna en [[kort introduktion till rollspel]] och/eller [Wikipedias sida om rollspel](https://sv.wikipedia.org/wiki/Rollspel) om du inte är bekant med bordsrollspel sedan tidigare.
 
-Erfarna/avancerade rollspelare bör inte ha alltför höga förväntningar; målet är inte i första hand att skapa en särskilt unik eller djup upplevelse utan snarare att göra det praktiskt och enkelt att spela. Räkna också med att jag (spelledaren) kommer att treva i början medan jag försöker hitta formen.
+Erfarna/avancerade rollspelare bör inte ha alltför höga [[förväntningar|vad du kan förvänta dig]]; målet är inte i första hand att skapa en särskilt unik eller djup upplevelse utan snarare att göra det praktiskt och enkelt att spela. Räkna också med att jag (spelledaren) kommer att treva i början medan jag försöker hitta formen.
 
 Om du är tror att du kan vara intresserad av att spela så läs gärna mer om:
 
