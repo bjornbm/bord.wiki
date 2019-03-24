@@ -28,6 +28,7 @@
 * [[Uppdrag]]
 * [[Första expeditionen]]
 * [[Andra expeditionen]]
+* [[Tredje expeditionen]]
 
 ### Platser
 

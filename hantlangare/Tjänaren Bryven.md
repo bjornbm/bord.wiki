@@ -12,4 +12,5 @@ Han är utrustad med 1 dagsranson mat, 1 vaxljus, personlig utrustning och 13�
 ### Tjänstgöringshistorik
 
 1.  Tjänstgjorde i [[andra expeditionen]] under [[äventyraren Cymbirr]].
+2.  Tjänstgjorde i [[tredje expeditionen]] under [[äventyraren Cymbirr]].
 

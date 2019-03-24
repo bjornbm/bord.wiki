@@ -3,11 +3,14 @@ Friherre Tathors skattmästare sköter de ekonomiska transaktionerna mellan frih
 * Utbetalning av ersättning för [[dräpta vättar|uppdrag]].
 * Insamling av ett tionde av alla skatter som bärgas. Det är obligatoriskt för alla äventyrargillets medlemmar att deklarera bärgade skatter snarast möjligt efter återkomst från en expedition.
 
+
 # Skattmästarens räkenskaper
+
 
 ## Nionde veckan i Rikets år 785
 
 (Inväntar deklaration.)
+
 
 ## Elfte veckan i Rikets år 785.
 
@@ -19,4 +22,13 @@ Bärgade skatter:
 
 Totalt värde: 115 silvermynt.
 
-Inbetalt tionde: 12 silvermynt.
+Insamlat tionde: 12 silvermynt.
+
+
+## Tolfte veckan i Rikets år 785
+
+Dräpta vättar: 1.
+
+Bärgade skatter:
+
+(Inväntar deklaration.)
