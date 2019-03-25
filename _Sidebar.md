@@ -26,6 +26,7 @@
 
 * [[Rykten]]
 * [[Uppdrag]]
+* [[Skattmästarens räkenskaper]]
 * [[Första expeditionen]]
 * [[Andra expeditionen]]
 * [[Tredje expeditionen]]
