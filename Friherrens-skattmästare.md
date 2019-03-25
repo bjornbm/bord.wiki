@@ -31,4 +31,12 @@ Dräpta vättar: 1.
 
 Bärgade skatter:
 
+* Två diadem av silver. Uppskattat värde: 20 silvermynt styck.
+* Två amuletter av guld, dekorerade med ormar. Uppskattat värde: 20 silvermynt styck.
+* Fyra små amuletter av guld i form av ormuvuden. Uppskattar värde: 10 silvermynt styck.
+* Tre enkla guldringar. Uppskattat värde: 20 silvermynt styck.
+* En silverring föreställande en huggorm som biter sig själv i svansen. Uppskattat värde: 10 silvermynt.
+* En stor skiva av okänd polerad metall. Uppskattat värde: 50 silvermynt.
+* Ett skelett av mindre huggorm (usch!). Uppskattat värde: 0 silvermynt.
+
 (Inväntar deklaration.)
