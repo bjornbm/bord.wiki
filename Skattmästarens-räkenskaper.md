@@ -4,7 +4,7 @@
 | (Inväntar deklaration)                                   |                      |                    |
 |                                                          |                      |                    |
 | **Elfte veckan i Rikets år 785**                         |                      |                    |
-| *Bärgade skatter*                                        | *Antal*              | *Värde/styck*      |
+| *Bärgade skatter*                                        | *Antal*              | *Värde/styck (uppskattat)*       |
 | Krona av silver                                          | 1 st                 | 50 sm              |
 | Amulett av guld, dekorerad med ormar och en röd ädelsten | 1 st                 | 50 sm              |
 | Silvermynt med okänd prägling                            | 15 st                | 1 sm               |
@@ -15,7 +15,7 @@
 | *Dräpta vättar*                                          | *Antal*              | *Ersättning/styck* |
 | Liten, blek, klibbig                                     | 1 st                 | 5 sm               |
 |                                                          | *Ersättning totalt:* | *5 sm*             |
-| *Bärgade skatter*                                        | *Antal*              | *Värde/styck*      |
+| *Bärgade skatter*                                        | *Antal*              | *Värde/styck (uppskattat)*      |
 | Diadem av silver                                         | 2 st                 | 20 sm              |
 | Amulett av guld, dekorerad med ormar                     | 2 st                 | 20 sm              |
 | Liten amulett av guld i form av ett ormhuvud             | 4 st                 | 10 sm              |
