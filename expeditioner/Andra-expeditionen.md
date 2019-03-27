@@ -21,7 +21,7 @@ Gruppen anlände till [[platsen för ryktet|Ormfolkets gravkammare]] och lyckade
 
 Porten till den cermoniella salen öppnades i form av att de klykor som hölls nere av en stenregel hölls på plats med hjälp av stenar från jordskredet. En öppning till ytterligare delar av graven hittades under en stenstaty, men innan den kunde utforskas blev Tyrax nästan dödad av ett skelett som vaknat till liv. Ytterligare blev Cymbirr rejält skadad av en pil som missat sitt mål. Den odöda återställdes till slut till ett dött tillstånd och i dess kista återfanns en krona av silver, en amulett av något slag och femton silvermynt av okänd valör som delades upp på ett rimligt vis.
 
-På väg ut stängdes porten till den cermoniella salen och återställdes till samma stadie den funnits i. Under natten helade Cymbirr Tyrax med läkande omslag varefter expeditionen återgick till Nordfäst för att skryta om sina bravader och vila upp sig inför kommande äventyr.
+På väg ut stängdes porten till den ceremoniella salen och återställdes till samma stadie den funnits i. Under natten helade Cymbirr Tyrax med läkande omslag varefter expeditionen återgick till Nordfäst för att skryta om sina bravader och vila upp sig inför kommande äventyr.
 
 # Skatter
 
