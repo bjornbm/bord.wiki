@@ -1,4 +1,4 @@
-_(Beskriven av [[äventyraren Svinulf]].)_
+_(Beskriven av [[äventyraren Svinulf]] efter [[andra expeditionen]].)_
 
 Ingången till gravkammaren avslöjades av ett jordskred och kan återfinnas inuti en kulle. Porten är en flera meter hög välvd stenport utsmyckad med ormar och benknotor, och anses en gång varit ett vackert hantverk men är numera sliten och ful av att ha varit täckt av jord i åratal. Porten är numera förstörd och en av dörrarna sprucken på mitten.
 
@@ -7,3 +7,4 @@ Huvudgången är gjord i sten men på sina ställen har naturen gjort sig påmin
 # Expeditioner till platsen
 
 * [[Andra expeditionen]]
+* [[Tredje expeditionen]]
