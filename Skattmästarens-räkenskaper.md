@@ -13,7 +13,7 @@
 |                                                          |                      |                    |
 | **Tolfte veckan i Rikets år 785**                        |                      |                    |
 | *Dräpta vättar*                                          | *Antal*              | *Ersättning/styck* |
-| Liten, blek, klibbig                                     | 1 st                 | 5 sm               |
+| Liten, blek, klibbig (”Surgug”)                          | 1 st                 | 5 sm               |
 |                                                          | *Ersättning totalt:* | *5 sm*             |
 | *Bärgade skatter*                                        | *Antal*              | *Värde/styck (uppskattat)*      |
 | Diadem av silver                                         | 2 st                 | 20 sm              |
