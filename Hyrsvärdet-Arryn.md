@@ -6,7 +6,7 @@ Hyrsvärdet Arryn kommer från en annan del av Riket och är här för amnestin.
 
 Han är bra på att övertala och lönndom och dålig på djur.
 
-Han är utrustad med ett långt vapen, en hjälm, 1 vaxljus, personlig utrustning och 19 silvermynt.
+Han är utrustad med ett spjut (långt), en hjälm, 1 vaxljus, personlig utrustning och 19 silvermynt.
 
 
 ### Tjänstgöringshistorik
