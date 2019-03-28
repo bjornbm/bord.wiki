@@ -13,7 +13,7 @@
 
 ### Hyrsvärd
 
-* [[Hyrsvärdet Arryn]]
+* [[Hyrsvärdet Arryn]] (nivå 1)
 * [[Hyrsvärdet Audhild]] (upptagen)
 * [[Hyrsvärdet Corin]] (upptagen)
 * [[Hyrsvärdet Hallbera]]

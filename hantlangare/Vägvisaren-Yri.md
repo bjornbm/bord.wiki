@@ -6,7 +6,7 @@ Vägvisaren Yri kommer från barbarländerna i öster och vill uppleva äventyr 
 
 Hon är mycket bra på överlevnad och dålig på att övertala.
 
-Hon är utrustad med ett kortsvärd, 1 dagsranson mat, 2 facklor, personlig utrustning och 12 silvermynt.
+Hon är utrustad med ett kortsvärd, 2 facklor, personlig utrustning och 12 silvermynt.
 
 Är sedan [[andra expeditionen]] rädd för att gå in/ner i gravplatser och kräver dubbelt betalt för sådana expeditioner.
 

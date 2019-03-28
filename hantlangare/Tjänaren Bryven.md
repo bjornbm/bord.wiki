@@ -1,4 +1,4 @@
-Nivå: 1
+Nivå: 1 (och 1 EP)
 
 Grundegenskaper: STY 1, TÅL 2, PRE 1, VIS 2, UTS 1.
 
@@ -6,7 +6,7 @@ Tjänaren Bryven kommer från en annan del av Riket och duger inte till annat.
 
 Han är bra på akrobatik och lönndom och dålig på att slåss.
 
-Han är utrustad med 1 dagsranson mat, 1 vaxljus, personlig utrustning och 13 silvermynt.
+Han är utrustad med 1 vaxljus, personlig utrustning och 19 silvermynt.
 
 
 ### Tjänstgöringshistorik
