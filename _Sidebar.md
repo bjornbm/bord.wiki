@@ -1,5 +1,7 @@
 ### [[Hemsidan|Home]] ([[Home]])
 
+### [[Bidra till wikin]]
+
 ### Obligatorisk läsning
 
 * [[Vad du kan förvänta dig]]
@@ -35,6 +37,4 @@
 ### Platser
 
 * [[Ormfolkets gravkammare]]
-
-### [[Bidra till wikin]]
 
