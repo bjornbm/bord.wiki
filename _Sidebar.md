@@ -11,7 +11,6 @@
 
 * [[Rollpersonerna och spelvärlden]]
 * [[Guide till spelvärlden]]
-* [[Regelsystem]]
 * [[Överlevnadshandbok]]
 
 ### Karaktärer
