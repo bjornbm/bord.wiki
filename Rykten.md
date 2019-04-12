@@ -4,9 +4,8 @@
 
 3.  Jägare rapporterar att ett jordskred i kullarna sydost om Nordfäst har blottat en uråldrig stenport dekorerad med reliefer av benknotor och ormar. (Undersökningar påbörjades av [[andra expeditionen]] och fortsattes av [[tredje expeditionen]].)
 
-4.  Vättar ska ha siktats i utkanten av en skogsdunge känd för att innehålla några nedbrända husgrunder runt en uttorkad brunn.
+4.  Vättar ska ha siktats i utkanten av en skogsdunge känd för att innehålla några nedbrända husgrunder runt en uttorkad brunn. (Undersökningar påbörjades av [[fjärde expeditionen]].)
 
 ### Upptagna rykten
 
 *   Rövare har attackerat handelskaravaner på landsvägen mellan Nordfäst och barbarländerna i öster. Enligt ryktet leds de av den ökända Ragna Rödöga som har ett pris på sitt huvud i Gangved. Deras spår leder mot en övergiven dvärgastad vid foten av Stridälvsbergen. (Följs upp av [[första expeditionen]].)
-
