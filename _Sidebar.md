@@ -20,7 +20,9 @@
 * [[Äventyraren Rolim]]
 * [[Äventyraren Svinulf]]
 * [[Äventyraren Tialha]]
+* Äventyraren Tomo
 * [[Äventyraren Tyrax den hese]]
+* Äventyraren Valkan
 * [[Hantlangare]]
 * [[Friherrens skattmästare]]
 * [[Kyrkogården]]
@@ -33,6 +35,7 @@
 * [[Första expeditionen]]
 * [[Andra expeditionen]]
 * [[Tredje expeditionen]]
+* [[Fjärde expeditionen]]
 
 ### Platser
 
