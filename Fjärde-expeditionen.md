@@ -15,4 +15,4 @@ Att undersöka ryktet om att [[vättar siktats i en skogsdunge|Rykten]].
 
 # Händelseförlopp
 
-_(Under nedtäckning.)_
+_(Under nedteckning.)_
