@@ -26,7 +26,7 @@ De kommer ner i en smal gång som snart vidgar sig till en bred hall kantad av h
 
 När svinulf närmar sig bassängen kastar sig en mumifierad hand upp ur vattnet och försöker strypa honom. Ytterligare en hand kryper upp och får tag i Bryven som flyr i panik. Cymbirr sätter efter men hans svärd missar sitt mål och svärd och mumiehand gör tillsammans nästan slut på stackars Bryven innan bägge mumiehänderna är sönderhackade.
 
-Gruppen bestämmer sig för att retirera ut ur gravkammaren för att sköta om den svårt skadade Bryven, men först avrättar de kallblodigt Surgug för att undvika eventuella obehagliga överraskningar medan de vilar.
+Gruppen bestämmer sig för att retirera ut ur gravkammaren för att sköta om den svårt skadade Bryven, men först [[avrättar de kallblodigt Surgug|Surgugs död]] för att undvika eventuella obehagliga överraskningar medan de vilar.
 
 Efter några timmars vila och omvårdnad är Bryven i mycket bättre skick och kan övertalas att följa med ned i gravkammaren igen. Väl nere i den oktagonala salen igen börjar de undersöka dörrarna.
 
