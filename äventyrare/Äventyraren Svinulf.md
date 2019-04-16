@@ -11,4 +11,5 @@ Han är utrustad med en dolk, en kortbåge med 9 pilar, tång, krita, snöre, s
 
 ### Historia
 
-Deltog i [[andra expeditionen]] då han hittade en krona av silver.
+1.  Deltog i [[andra expeditionen]] då han hittade en krona av silver.
+2.  Deltog i [[tredje expeditionen]] då han hittade en silverring föreställande en huggorm som biter sig i svansen.

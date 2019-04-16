@@ -11,4 +11,5 @@ Han är utrustad med ett kortsvärd, ett kastspjut, tång, krita, snöre, stor s
 
 ### Historia
 
-Deltog i [[andra expeditionen]] då han hittade en guldamulett dekorerad med ormar som slingrar sig kring en röd sten.
+1.  Deltog i [[andra expeditionen]] då han hittade en guldamulett dekorerad med ormar som slingrar sig kring en röd sten.
+2.  Deltog i [[tredje expeditionen]] då han nästan dräpte sin [[tjänare Bryven|tjänaren Bryven]].
