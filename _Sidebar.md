@@ -20,9 +20,9 @@
 * [[Äventyraren Rolim]]
 * [[Äventyraren Svinulf]]
 * [[Äventyraren Tialha]]
-* Äventyraren Tomo
+* [[Äventyraren Tomo]]
 * [[Äventyraren Tyrax den hese]]
-* Äventyraren Valkan
+* [[Äventyraren Valkan]]
 * [[Hantlangare]]
 * [[Friherrens skattmästare]]
 * [[Kyrkogården]]

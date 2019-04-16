@@ -2,11 +2,13 @@
 
 ### Tjänare
 
+* [[Tjänaren Arryn]] (nivå 1, slutat)
 * [[Tjänaren Bryven]] (nivå 1)
 * [[Tjänaren Trisbella]] (nivå 1)
 
 ### Vägvisare
 
+* [[Vägvisaren Elmas]] (nivå 1)
 * [[Vägvisaren Garda]] (upptagen)
 * [[Vägvisaren Svinulf]]
 * [[Vägvisaren Yri]] (nivå 1)
@@ -24,3 +26,6 @@
 * [[Specialisten Estar]]
 * [[Specialisten Grebella]]
 
+### Följeslagare
+
+* [[Följeslagaren Garda]] (Nivå 1, upptagen)

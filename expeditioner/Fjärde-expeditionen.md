@@ -2,11 +2,11 @@ Femtonde veckan i Rikets år 785.
 
 # Expeditonsmedlemmar
 
-* Äventyraren Tomo med
-    - tjänaren Arryn.
-* Äventyraren Valcan med
-    - hyrsvärdet Garda och
-    - vägvisaren Elmas.
+* [[Äventyraren Tomo]] med
+    - [[tjänaren Arryn]].
+* [[Äventyraren Valcan]] med
+    - [[hyrsvärdet Garda|följeslagaren Garda]] och
+    - [[vägvisaren Elmas]].
 
 # Expeditionens syfte
 
