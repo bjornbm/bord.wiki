@@ -10,4 +10,4 @@ Han är utrustad med ett kortsvärd, en kastyxa, en sköld, dyrksats, rep, stål
 
 ### Historia
 
-Deltog i [[fjärde expeditionen]] där han ABUSE sin [[tjänare Arryn|tjänaren Arryn]].
+Deltog i [[fjärde expeditionen]] under vilken han kastade sin [[tjänare Arryn|tjänaren Arryn]] till vättarna (bokstavligt).
