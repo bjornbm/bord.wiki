@@ -22,7 +22,7 @@
 * [[Äventyraren Tialha]]
 * [[Äventyraren Tomo]]
 * [[Äventyraren Tyrax den hese]]
-* [[Äventyraren Valkan]]
+* [[Äventyraren Valcan]]
 * [[Hantlangare]]
 * [[Friherrens skattmästare]]
 * [[Kyrkogården]]
