@@ -1,6 +1,6 @@
-Nivå: 1 (”_fackelbärare_”)
+Nivå: 2 (”_stigfinnare_”)
 
-Grundegenskaper: \KRP 1, \HVD 1, \UTS 2.
+Grundegenskaper: KRP 1, HVD 1, UTS 3.
 
 Äventyraren Valcan kommer från Tyrrne och vill bevis att han kan ”bli någon”.
 
