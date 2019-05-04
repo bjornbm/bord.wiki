@@ -18,6 +18,7 @@
 
 * [[Äventyraren Cymbirr]]
 * [[Äventyraren Rolim]]
+* [[Äventyraren Iwiljetim]]
 * [[Äventyraren Svinulf]]
 * [[Äventyraren Tialha]]
 * [[Äventyraren Tomo]]
@@ -36,6 +37,7 @@
 * [[Andra expeditionen]]
 * [[Tredje expeditionen]]
 * [[Fjärde expeditionen]]
+* [[Femte expeditionen]]
 
 ### Platser
 

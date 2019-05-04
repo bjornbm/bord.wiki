@@ -1,4 +1,9 @@
-Än så länge är det tomt på kyrkogården.
+# Artonde veckan i Rikets år 785
+
+Hyrsvärdet Pafina (nivå 0) kom från Tyrrne och dög inte till annat. Under [[femte expeditionen]] hann hon dräpa tre vättar och deras kamphund innan hennes skalle krossades av en morgonstjärna.
+
+Hyrsvärdet Saida (nivå 0) kom från Tyrrne och ville uppleva äventyr och spänning. En kamphund slet sönder hennes strupe under [[femte expeditionen]].
+
 
 ***
 

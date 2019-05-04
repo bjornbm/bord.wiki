@@ -6,9 +6,21 @@ Grundegenskaper: KRP 1, HVD 1, UTS 3.
 
 Valcan är kort och smal och tanig, med halvlångt blont hår och en iögonfallande halsduk.
 
-Han är utrustad med ett kortsvärd, två kastspjut, en sköld, 1 läkande omslag, 2 facklor, personlig utrustning och 31 silvermynt.
+Han är utrustad med
+ett kortsvärd,
+två kastspjut,
+en sköld,
+änterhake,
+rep,
+kofot
+visselpipa,
+4 facklor,
+2 vaxljus,
+personlig utrustning och
+53 silvermynt.
 
 
 ### Historia
 
-Deltog i [[fjärde expeditionen]].
+1.  Deltog i [[fjärde expeditionen]].
+2.  Deltog i [[femte expeditionen]].
