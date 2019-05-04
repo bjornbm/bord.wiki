@@ -28,5 +28,5 @@
 
 ### Följeslagare
 
-* [[Följeslagaren Garda]] (Nivå 1, upptagen)
-* [[Följeslagaren Sigil]] (Nivå 1, upptagen)
+* [[Följeslagaren Garda]] (Nivå 1)
+* [[Följeslagaren Sigil]] (Nivå 1)
