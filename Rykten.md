@@ -4,7 +4,7 @@
 
 3.  Jägare rapporterar att ett jordskred i kullarna sydost om Nordfäst har blottat en uråldrig stenport dekorerad med reliefer av benknotor och ormar. (Undersökningar påbörjades av [[andra expeditionen]] och fortsattes av [[tredje expeditionen]].)
 
-4.  Vättar ska ha siktats i utkanten av en skogsdunge känd för att innehålla några nedbrända husgrunder runt en uttorkad brunn. (Undersökningar påbörjades av [[fjärde expeditionen]].)
+4.  Vättar ska ha siktats i utkanten av en skogsdunge känd för att innehålla några nedbrända husgrunder runt en uttorkad brunn. (Undersökningar påbörjades av [[fjärde expeditionen]] och fortsattes av [[femte expeditionen]].)
 
 ### Upptagna rykten
 

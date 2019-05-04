@@ -12,7 +12,7 @@ Artonde veckan i Rikets år 785.
 
 # Expeditionens syfte
 
-Att fortsätta undersökningarna av den brunn som bebos av [[vättar i en skogsdunge|Rykten]].
+Att fortsätta [[fjärde expeditionens|fjärde expeditionen]] undersökningar av ett vättenäste i botten av en brunn.
 
 
 # Händelseförlopp
