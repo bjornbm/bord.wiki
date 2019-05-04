@@ -14,3 +14,7 @@ Håll dock i åtanke att följande gäller i det här spelet:
 2.  Pengar ger inte erfarenhetspoäng.
 3.  Magi är ovanligt.
 4.  Lampolja beter sig som [lampolja](https://sv.wikipedia.org/wiki/Oljelampa), vilket innebär att den inte är explosiv och är svår att antända om den inte är uppsugen i en veke.
+
+***
+
+[![Viktor Mikhailovich Vasnetsov, After Igor Svyatoslavich's fighting with the Cumans, 1880](https://upload.wikimedia.org/wikipedia/commons/6/6f/Igorsvyat.jpg)](https://commons.wikimedia.org/wiki/File:Igorsvyat.jpg)

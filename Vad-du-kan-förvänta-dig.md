@@ -13,7 +13,3 @@
 *   Förvänta dig inte komplexa relationsdramer och djuplodande utforskning av era karaktärers känslolivs utveckling över tid. Du är såklart välkommen att rollspela så djupt du vill, men det finns inga inbyggda belöningsstrukturer för det i spelsystemet.
 
 *   Förvänta dig en spelledare som trevar i början och försöker hitta formen.
-
-***
-
-[![Viktor Mikhailovich Vasnetsov, After Igor Svyatoslavich's fighting with the Cumans, 1880](https://upload.wikimedia.org/wikipedia/commons/6/6f/Igorsvyat.jpg)](https://commons.wikimedia.org/wiki/File:Igorsvyat.jpg)
