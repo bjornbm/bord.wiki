@@ -42,10 +42,10 @@
 | Gråhyad snigelätare                                      | 6 st                 | 5 ***s***                  |
 |                                                          | *Ersättning totalt:* | *30 **s***                 |
 | *Bärgade skatter*                                        | *Antal*              | *Värde/styck (uppskattat)* |
-| Silvermynt                                               | 77 st                | 1 ***s***                  |
+| Silvermynt                                               | 88 st                | 1 ***s***                  |
 | En samling vättesmidda vapen                             | 1 st                 | 18 ***s***                 |
 | Morgonstjärna (begagnad)                                 | 1 st                 | 25 ***s***                 |
 | Krona i form av en demonklo, av koppar med agater        | 1 st                 | 50 ***s***                 |
-|                                                          | *Värde totalt:*      | *170 **s***                |
-|                                                          | *Tionde:*            | *17 **s***                 |
+|                                                          | *Värde totalt:*      | *181 **s***                |
+|                                                          | *Tionde:*            | *18 **s***                 |
 
