@@ -17,7 +17,7 @@ tält,
 en flaska med Sols vatten,
 2 facklor,
 personlig utrustning och
-22 silvermynt.
+36 silvermynt.
 
 
 ### Historia

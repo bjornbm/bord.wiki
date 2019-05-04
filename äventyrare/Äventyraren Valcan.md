@@ -17,7 +17,7 @@ visselpipa,
 4 facklor,
 2 vaxljus,
 personlig utrustning och
-53 silvermynt.
+67 silvermynt.
 
 
 ### Historia
