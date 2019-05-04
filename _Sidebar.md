@@ -41,5 +41,6 @@
 
 ### Platser
 
+* [[Demondyrkarnas by]]
 * [[Ormfolkets gravkammare]]
-
+* [[Solklostret]]
