@@ -1,6 +1,6 @@
 Följeslagare till [[Äventyraren Iwiljetim]].
 
-Nivå: 1
+Nivå: 1 (+1 EP)
 
 Grundegenskaper: KRP 1, HVD 2, UTS 1.
 
