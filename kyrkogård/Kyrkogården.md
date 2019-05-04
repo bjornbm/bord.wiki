@@ -1,4 +1,4 @@
-1.  Hyrsvärdet Saida (nivå 0) kom från Tyrrne och ville uppleva äventyr och spänning. En kamphund slet sönder hennes strupe under [[femte expeditionen]]. Hon är begravd i byn [[Vylken]].
+1.  Hyrsvärdet Saida (nivå 0) kom från Tyrrne och ville uppleva äventyr och spänning. En kamphund slet sönder hennes strupe under [[femte expeditionen]]. Hon är begravd i byn Vylken.
 
 2.  Hyrsvärdet Pafina (nivå 0) kom från Tyrrne och dög inte till annat. Under [[femte expeditionen]] hann hon dräpa tre vättar och deras kamphund innan hennes skalle krossades av en morgonstjärna. Hon begravdes i byn Vylken och hennes ägodelar donerades till [[Solklostret]].
 
