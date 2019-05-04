@@ -1,10 +1,10 @@
-Solklostret i Norrläna grundades av Solriddarordnen Sols förkämpar och var Rikets första utpost i Norrläna. Det byggdes för militär funktion med höga befästa murar, stall, exercisområden, och fånghålor och I sin storhetstid sägs det ha härbärgat trettio Solriddare och hundratalet infanterister, samt ickestridande personal som behövdes för att underhålla styrkornat och klostret. Numer bor där endast ett trettiotal munkar under ledning av abbotten Sifimus samt en handful inhyrda vakter vars uppgift är att skydda klostret samt eskortera munkar på ärenden till Nordfäst och annorstädes.
+Solklostret i [[Norrläna|Guide till spelvärlden#Norrläna]] grundades av Solriddarordnen Sols förkämpar och var [[Rikets|Guide till spelvärlden#Riket]] första utpost i Norrläna. Det byggdes för militär funktion med höga befästa murar, stall, exercisområden, och fånghålor och I sin storhetstid sägs det ha härbärgat trettio Solriddare och hundratalet infanterister, samt ickestridande personal som behövdes för att underhålla styrkornat och klostret. Numer bor där endast ett trettiotal munkar under ledning av abbotten Sifimus samt en handful inhyrda vakter vars uppgift är att skydda klostret samt eskortera munkar på ärenden till [[Nordfäst|Guide till spelvärlden#Norrläna]] och annorstädes.
 
 
 Källkapellet
 ------------
 
-Klostret grundades vid en kallkälla som garanterar tillgång till vatten vid en eventuell belägring. Källan anses vara en gåva från Sol för att underlätta Rikets erövring av Norrläna. Ett kapell har rests över källan och därifrån leds vatten till andra delar av klostret.
+Klostret grundades vid en kallkälla som garanterar tillgång till vatten vid en eventuell belägring. Källan anses vara en gåva från [[Sol|Guide till spelvärlden#Religion]] för att underlätta Rikets erövring av Norrläna. Ett kapell har rests över källan och därifrån leds vatten till andra delar av klostret.
 
 
 Biblioteket
