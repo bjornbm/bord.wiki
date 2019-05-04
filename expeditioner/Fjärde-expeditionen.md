@@ -17,7 +17,7 @@ Att undersöka ryktet om att [[vättar siktats i en skogsdunge|Rykten]].
 
 _(Återberättat av [[äventyraren Valcan]].)_
 
-Valcan och Tomo var båda ute efter lättförtjänta pengar och slog följe för att [[samla vätteöron|uppdrag]] vid den brända byn.
+Valcan och Tomo var båda ute efter lättförtjänta pengar och slog följe för att [[samla vätteöron|uppdrag]] vid [[den brända byn|demondyrkarnas by]].
 
 Då deras styrka inte låg i svärdets makt så valde Valcan att hyra in en bastant kvinna vid namn Garda som hyrsvärd och vägvisaren Elmas.
 Tomo som höll lite hårdare i sin pung gick noga igenom de hantlangare som hyrde ut sina tjänster och valde till sist tjänaren Arryn.
