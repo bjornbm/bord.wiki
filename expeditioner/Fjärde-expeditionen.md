@@ -45,7 +45,7 @@ Denna gång för att samla både öron och slemmiga tungor. Deras liv avslutades
 Äventyrarna fortsatte djupare in och skulle klättra ned för ett par uthuggna steg i berget när Valcan stör en huggorm som legat och vilat och får ett bett i benet som belöning.
 Det beslutas här att gruppen ska bege sig tillbaka i stället för att fortsätta.
 Bättre att få de mynt de tjänat ihop än att riskera allt.
-Dock så ser de innan de beger sig hemåt att det finns en gammal trädörr med en ett snidat demonansikte. Det ser gammalt ut och inte som nånting vättarna skulle har åstadkommit.
+Dock så ser de innan de beger sig hemåt att det finns en gammal trädörr med ett snidat demonansikte därnere i underjorden. Det ser gammalt ut och inte som nånting vättarna skulle ha åstadkommit.
 Vad kan det betyda?
 
 På väg upp upp ur brunnen lägger de dessutom märke till någon form av symbol målad i svart färg på undersidan av brunnens tak.
