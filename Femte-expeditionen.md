@@ -29,7 +29,7 @@ Valcan gjorde efterforskningar i Nordfäst om symbolen de sett under brunnens ta
 I [[klostrets bibliotek|Solklostret#bibliotek]] uppdagades att byn hade varit hem åt en [[kult av demon-dyrkare|Demondyrkarnas by]]. En kult som Sols kämpar nedgjort och bränt för över 150 år sedan. Och att detta måste ha varit lämningar de missat.
 
 I klostret mötte Valcan även [[äventyraren Iwiljetim]].
-En äventyrare vars ålder kanske var bättre lämpad framför en brasa under en filt, men vars vilja och tro drev honom framåt med en styrka större än de flesta unga mäns.
+En följare av Sol vars ålder kanske var bättre lämpad framför en brasa under en filt, men vars vilja och tro drev honom framåt med en styrka större än de flesta unga mäns.
 Vid sin sida hade han den unga Sigil och de var båda villiga att i Sols namn bekämpa de vättar och annat mörker som fanns vid den gamla byn. För att ytterligare stärka gruppen rekryterade Iwiljetim [[hyrsvärdet Pafina|kyrkogården]] ur klostrets vaktstyrka.
 
 Följet övernattade liksom förra gången i byn Vylken för att kunna komma fram till vättarnas boning i solens sken.
