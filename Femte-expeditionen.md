@@ -66,5 +66,5 @@ Den andra dörren hade blockerats med bråte för att förhindra att den öppnad
 Då jakt på vättar var det som äventyrarna var efter och det nu var slutfört så begav sig äventyrarna tillbaka.
 De begravde sina fallna kamrater i byn Vylken där de tidigare övernattat och tog vägen förbi klostret då Iwiljetim ville be för deras själar. Nånting som Valcan upptäckt under resan innefattade en stor del vin från Iwiljetims sida.
 
-Rikedomarna som skulle beskattas var magra.
+Rikedomarna som skulle [[beskattas|Skattmästarens räkenskaper]] var magra.
 Slitna vapen. Lite silver och en krona i form av en klo med fina stenar.
