@@ -32,7 +32,7 @@ I klostret mötte Valcan även [[äventyraren Iwiljetim]].
 En följare av Sol vars ålder kanske var bättre lämpad framför en brasa under en filt, men vars vilja och tro drev honom framåt med en styrka större än de flesta unga mäns.
 Vid sin sida hade han den unga Sigil och de var båda villiga att i Sols namn bekämpa de vättar och annat mörker som fanns vid den gamla byn. För att ytterligare stärka gruppen rekryterade Iwiljetim [[hyrsvärdet Pafina|kyrkogården]] ur klostrets vaktstyrka.
 
-Följet övernattade liksom förra gången i byn Vylken för att kunna komma fram till vättarnas boning i solens sken.
+Följet övernattade [[liksom förra gången|fjärde expeditionen]] i byn Vylken för att kunna komma fram till vättarnas boning i solens sken.
 
 Ruinerna var sig lika men denna gång hade vätte-skallar satts upp på pålar runt utkanten av bokdungen för att skrämma bort inkräktare. Nånting som inte hjälpte denna gång till vättarnas kommande sorg.
 
