@@ -26,7 +26,7 @@ I stället så hyrde Valcan och hans [[följeslagare Garda|följeslagaren Garda]
 
 Valcan gjorde efterforskningar i Nordfäst om symbolen de sett under brunnens tak. Han lärde sig tyvärr inget specifikt om symbolen, men däremot fick han reda på byn runtomkring brunnen brändes ned av Solriddare för över 100 år sedan. Han beslutade att bege sig till [[Solklostret]] där det torde gå att få mer information om händelsen.
 
-I klostrets bibliotek uppdagades att byn hade varit hem åt en [[kult av demon-dyrkare|Demondyrkarnas by]]. En kult som Sols kämpar nedgjort och bränt för över 150 år sedan. Och att detta måste ha varit lämningar de missat.
+I [[klostrets bibliotek|Solklostret#bibliotek]] uppdagades att byn hade varit hem åt en [[kult av demon-dyrkare|Demondyrkarnas by]]. En kult som Sols kämpar nedgjort och bränt för över 150 år sedan. Och att detta måste ha varit lämningar de missat.
 
 I klostret mötte Valcan även [[äventyraren Iwiljetim]].
 En äventyrare vars ålder kanske var bättre lämpad framför en brasa under en filt, men vars vilja och tro drev honom framåt med en styrka större än de flesta unga mäns.
