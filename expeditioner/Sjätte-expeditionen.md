@@ -7,9 +7,7 @@ Nittonde veckan i Rikets år 785.
 
 # Expeditionens syfte
 
-En grupp banditer har trakasserat bönder i ett område långt från Nordfästs milis. Fyra storbönder har gått ihop och utlovat en belöning till den som kan föra banditerna till rättvisan. En herde som banditerna stulit får från lyckades spårade dem till grottan de gömmer sig i och rapportera om fyndet.
-
-Expeditionen syftade till att ta itu med banditerna i utbyte mot den utlovade belöningen.
+Att ta itu med de [[banditer som trakasserat bönder|uppdrag]] i utbyte mot en utlovad belöningen.
 
 # Händelseförlopp
 
