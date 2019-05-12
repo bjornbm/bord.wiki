@@ -6,6 +6,7 @@ Grundegenskaper: KRP 2, HVD 2, UTS 1.
 
 Han är utrustad med
 ett kortsvärd,
+ett spjut,
 en sköld,
 en hjälm,
 ett rep och en änterhake,
@@ -14,7 +15,7 @@ en krita,
 en oljelykta,
 4 facklor,
 personlig utrustning och
-5 silvermynt.
+141 silvermynt.
 
 
 ### Historia

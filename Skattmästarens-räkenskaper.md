@@ -48,4 +48,19 @@
 | Krona i form av en demonklo, av koppar med agater        | 1 st                 | 50 ***s***                 |
 |                                                          | *Värde totalt:*      | *181 **s***                |
 |                                                          | *Tionde:*            | *18 **s***                 |
+|                                                          |                      |                            |
+| **Nittonde veckan i Rikets år 785**                      |                      |                            |
+| *Belöningar*                                             | *Antal*              | *Ersättning/styck*         |
+| Föra banditgäng inför rättvisan                          | 1 st                 | 40 ***s***                 |
+|                                                          | *Belöning totalt:*   | *40 **s***                 |
+| *Bärgade skatter*                                        | *Antal*              | *Värde/styck (uppskattat)* |
+| Silvermynt                                               | 48 st                | 1 ***s***                  |
+| Diverse stöldgods av mindre värde                        | 1 st                 | 43 ***s***                 |
+| Spjut (begagnad)                                         | 1 st                 | 10 ***s***                 |
+| Hjälm (begagnad)                                         | 1 st                 | 10 ***s***                 |
+| Yxa (begagnad)                                           | 1 st                 | 10 ***s***                 |
+| Kortsvärd (begagnad)                                     | 1 st                 | 10 ***s***                 |
+| Knölpåkar, knivar och dylikt                             | 4 st                 | 5 ***s***                  |
+|                                                          | *Värde totalt:*      | *151 **s***                |
+|                                                          | *Tionde:*            | *15 **s***                 |
 
