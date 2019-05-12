@@ -20,6 +20,7 @@
 * [[Äventyraren Rolim]]
 * [[Äventyraren Iwiljetim]]
 * [[Äventyraren Svinulf]]
+* [[Äventyraren Thorsgest]]
 * [[Äventyraren Tialha]]
 * [[Äventyraren Tomo]]
 * [[Äventyraren Tyrax den hese]]
@@ -38,6 +39,7 @@
 * [[Tredje expeditionen]]
 * [[Fjärde expeditionen]]
 * [[Femte expeditionen]]
+* [[Sjätte expeditionen]]
 
 ### Platser
 

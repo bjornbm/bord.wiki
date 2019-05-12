@@ -20,6 +20,7 @@
 * [[Hyrsvärdet Corin]] (upptagen)
 * [[Hyrsvärdet Hallbera]]
 * [[Hyrsvärdet Hallmund]] (upptagen)
+* [[Hyrsvärdet Jomar Fromme]]
 
 ### Specialister
 
