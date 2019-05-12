@@ -24,7 +24,7 @@ När såren var läkta och silver i pungen sinat så var det dags att åter igen
 Denna gång var det dock utan [[äventyraren Tomo]], då ryktet sade att han gjort saker man inte ska och spenderade tid i stupstocken.
 I stället så hyrde Valcan och hans [[följeslagare Garda|följeslagaren Garda]] in det äventyrslystna hyrsvärdet Saida och valde att även åter igen använda sig av [[vägvisaren Elmas]] tjänster.
 
-Valcan gjorde efterforskningar i Nordfäst om symbolen de sett under brunnens tak. Han lärde sig tyvärr inget specifikt om symbolen, men däremot fick han reda på byn runtomkring brunnen brändes ned av Solriddare för över 100 år sedan. Han beslutade att bege sig till [[Solklostret]] där det torde gå att få mer information om händelsen.
+Valcan gjorde efterforskningar i Nordfäst om symbolen de sett under brunnens tak. Han lärde sig tyvärr inget specifikt om symbolen, men däremot fick han reda på att byn runtomkring brunnen brändes ned av Solriddare för över 100 år sedan. Han beslutade att bege sig till [[Solklostret]] där det torde gå att få mer information om händelsen.
 
 I [[klostrets bibliotek|Solklostret#bibliotek]] uppdagades att byn hade varit hem åt en [[kult av demon-dyrkare|Demondyrkarnas by]]. En kult som Sols kämpar nedgjort och bränt för över 150 år sedan. Och att detta måste ha varit lämningar de missat.
 
@@ -32,7 +32,7 @@ I klostret mötte Valcan även [[äventyraren Iwiljetim]].
 En följare av Sol vars ålder kanske var bättre lämpad framför en brasa under en filt, men vars vilja och tro drev honom framåt med en styrka större än de flesta unga mäns.
 Vid sin sida hade han den unga Sigil och de var båda villiga att i Sols namn bekämpa de vättar och annat mörker som fanns vid den gamla byn. För att ytterligare stärka gruppen rekryterade Iwiljetim [[hyrsvärdet Pafina|kyrkogården]] ur klostrets vaktstyrka.
 
-Följet övernattade liksom förra gången i byn Vylken för att kunna komma fram till vättarnas boning i solens sken.
+Följet övernattade [[liksom förra gången|fjärde expeditionen]] i byn Vylken för att kunna komma fram till vättarnas boning i solens sken.
 
 Ruinerna var sig lika men denna gång hade vätte-skallar satts upp på pålar runt utkanten av bokdungen för att skrämma bort inkräktare. Nånting som inte hjälpte denna gång till vättarnas kommande sorg.
 
@@ -59,7 +59,7 @@ Medans äventyrarna återhämtade sig, bad böner för de döda och samlade vät
 Rummet bakom demon-dörren hade använts som bo-plats av vättarna. I mitten av rummet ur ett stort hål i golvet så brann en grön eld som såg ut att komma ifrån underjorden. Här rostades en av deras egna på ett spett över elden och rummet fylldes med en doft av grillat kött.
 
 Bortom rummet med elden fanns en korridor med två dörrar.
-Den ena dörren ledde in till det rum där vättarnas ledare vistades sig.
+Den ena dörren ledde in till det rum där vättarnas ledare vistades med sina livvakter.
 Stora statyer i sten föreställande demoner stod i rummets fyra hörn och en kista med silver fanns att finna här inne.
 Den andra dörren hade blockerats med bråte för att förhindra att den öppnades och på väggen mittemot så fanns ett gammalt tecken i torkat blod. Samma tecken som fanns i brunnens tak. En cirkel med en triangel runt om.
 
