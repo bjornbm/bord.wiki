@@ -1,6 +1,6 @@
 Nivå: 2 (”_stigfinnare_”)
 
-Grundegenskaper: KRP 2, HVD 1, UTS 1.
+Grundegenskaper: KRP 2, HVD 2, UTS 1.
 
 Äventyraren Thorsgest kommer från barbarländerna i öster. Han är en före detta gladiator som vann sin frihet på arenan. Det enda han känner är svärdets väg och alla silvermynt som passerar hans händer är fläckade av blod.
 
