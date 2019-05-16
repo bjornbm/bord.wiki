@@ -9,15 +9,17 @@ ett kortsvärd,
 ett spjut,
 en sköld,
 en hjälm,
+en rustning,
 ett rep och en änterhake,
 en tång,
 en krita,
 en oljelykta,
 4 facklor,
 personlig utrustning och
-141 silvermynt.
+71 silvermynt.
 
 
 ### Historia
 
-1.  Deltog i [[sjätte expeditionen]].
+1.  Ledde [[sjätte expeditionen]].
+2.  Ledde [[sjunde expeditionen]].

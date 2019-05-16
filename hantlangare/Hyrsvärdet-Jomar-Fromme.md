@@ -10,4 +10,4 @@ Jomar är utrustad med ett spjut, en yxa, en kortbåge med 7 pilar, 1 vaxljus, 
 ### Tjänstgöringshistorik
 
 1.  Tjänstgjorde i [[sjätte expeditionen]] under [[äventyraren Thorsgest]].
-
+2.  Tjänstgjorde i [[sjunde expeditionen]] under [[äventyraren Thorsgest]].
