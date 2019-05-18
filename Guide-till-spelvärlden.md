@@ -101,7 +101,7 @@ _fackelbärare_ (nivå 1),
 _vägvisare_ (nivå 2),
 _äventyrare_ (nivå 3),
 _utforskare_ (nivå 4), eller
-_erövrare_ (nivå 5).
+_erövrare_ (nivå 5+).
 
 Om en medlem skulle avlida under en expedition åtar sig övriga medlemmar att, såvida riskerna och kostnaderna det innebär är rimliga, omhänderta hens kropp och fördela hens tillhörigheter enligt hens testamente.
 
