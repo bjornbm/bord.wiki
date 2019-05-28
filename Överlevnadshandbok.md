@@ -1,5 +1,5 @@
 Om du inte har tidigare erfarenhet av [OSR](https://en.wikipedia.org/wiki/Old_School_Revival)-rollspel och deras ofta dödliga grottkräl så kan spelet kännas brutalt och oförlåtande.
-Det är inte ossannolikt att äventyrare (rollpersoner) och/eller hantlangare kommer att stryka med under expeditioner på grund av oförsiktighet eller otur.
+Det är inte osannolikt att äventyrare (rollpersoner) och/eller hantlangare kommer att stryka med under expeditioner på grund av oförsiktighet eller otur.
 
 För att öka dina chanser att överleva kan du läsa artikeln ”[Att bemästra spelet – En handbok för överlevnad i rollspel av den gamla skolan](https://drive.google.com/file/d/0B_mxTO-cRnfyTms2LWQ1SVVldHc/)” av Terje Nordin och Mattias Närvä.
 
