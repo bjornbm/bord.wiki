@@ -10,7 +10,7 @@ För att öka dina chanser att överleva kan du läsa artikeln ”[Att bemästra
 
 Håll dock i åtanke att följande gäller i det här spelet:
 
-1.  Formella ”klasser” används inte utan alla rollpersoner spelar ”äventyrare”.
+1.  Formella ”klasser” används inte utan alla rollpersoner är ”äventyrare”.
 2.  Pengar ger inte erfarenhetspoäng.
 3.  Magi är ovanligt.
 4.  Lampolja beter sig som [lampolja](https://sv.wikipedia.org/wiki/Oljelampa), vilket innebär att den inte är explosiv och är svår att antända om den inte är uppsugen i en veke.
