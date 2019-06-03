@@ -24,7 +24,7 @@ Korridoring mynnade ut i ett rum med tre pelare och en staty av en illvättekrig
 
 I paniken hade ingen en tanke på snubbeltråden de undvikit tidigare och Thidrik som sprang först snubblade rakt över den och träffades i fallet av en giftpil avfyrad av någon dold mekanism. Pilen träffade illa och det brännande giftet transporterades snabbt till Thidriks hjärta som kollapsade i smärtsamma kramper.
 
-Spöket hade inte tagit upp jakten och de drog sig försiktigt tillbaka till ytan, bärandes Thidriks kropp. De var nedslagna av att ha förlorat Thidrik och rådvilla hur de skulle kunna ta itu med spöket. De beslutade att de skulle föra med sig Thidriks kropp till närmaste by för att begrava honom på byns kyrkogård.
+Spöket hade inte tagit upp jakten och de drog sig försiktigt tillbaka till ytan, bärandes Thidriks kropp. De var nedslagna av att ha förlorat Thidrik och rådvilla hur de skulle kunna ta itu med spöket. De beslutade att de skulle föra med sig Thidriks kropp till den närliggande byn Lotra för att begrava honom på byns kyrkogård.
 
 Prästen i byns solkyrka lovade att ombesöja Thidriks begravning. Vid förfrågan om spöken föreslog han en aning [[conflicted]] att de skulle söka råd hos gamla Anagatha. Den otrogna Anagatha levde ensam i en hydda  högt på en klippig kulle intill byn. Promenaden dit var svår och tog flera timmar. Anagatha kunde inte ge råd för hur de skulle ta itu med spöket, men erbjöd att kokade ihop en stärkande dryck som hon lovade skulle vara dem till hjälp. I gengäld begärde hon en död mans kropp. Jomar funderade på vad prästen skulle säga om de bad att få tillbaka Thidriks kropp men Thorsgest kom på att de kunde ta en av de döda banditerna som de lämnat insvepta i banditgrottan under [[sjätte expeditionen]].
 
@@ -32,7 +32,7 @@ Efter en natt på byns värdshus återvände de till banditgrottan. Strax innan 
 
 I brist på andra råd gav de sig på statyn med baksidan av Jomars yxa, och spöket i sin tur gav sig på dem med ett hjärtskärande ylande. Spökets kalla händer kylbrände Thorsgests bröstkorg illa utan att hans nyinhandlade rustning hjälpte det minsta. Jomar gav till sist statyn nådastöten med hammaren och när den rasade ihop svepte en isande vind ut det vrålande spöket ur rummet.
 
-Thorsgest bestämde att det var dags att återvända till byn för att lämna den utlovade banditkroppen till Anagatha och vila upp sig på värdshuset. Jomar hade inga invändningar, han jobbade ju trots allt enligt dagstaxa.Anagatha hade nog önskat sig något färskare den veckogamla banditkroppen, men muttrade att det finge duga.
+Thorsgest bestämde att det var dags att återvända till Lotra för att lämna den utlovade banditkroppen till Anagatha och vila upp sig på värdshuset. Jomar hade inga invändningar, han jobbade ju trots allt enligt dagstaxa. Anagatha hade nog önskat sig något färskare den veckogamla banditkroppen, men muttrade att det finge duga.
 
 Efter ännu en natt på byns värdshus återvände de till rummet med den krossade statyn för att undersöka det närmare. Jomar tog med ett fragment av statyn som var gjord av en marmorliknande svart sten med gyllenglittrande strimmor. I rummets bortre vägg fann Thorsgest konturerna av en lönndörr med ett nyckelhål. Försök att tvinga upp dörren var fruktlösa så de begav sig tillbaka till den stängda dörren i korridoren som de hittills lämnat orörd.
 
@@ -67,9 +67,9 @@ Räkenskaper
 - Jomar, 3 dagar: 30 s.
 - Lampolja: 1 s.
 
+- Krigaren
+    - Tung rustning
+    - Armband, silver, 2 st a 20 s
+    - 34 silvermynt
+- Stenflisa med guldstrimmor, 20 s
 
-Trådar
-======
-
-1.  Undersöka rummet med spöket.
-2.  Undersöka stängda dörren.
