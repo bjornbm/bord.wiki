@@ -1,6 +1,6 @@
 Elfte veckan i Rikets år 785.
 
-# Expeditonsmedlemmar
+# Expeditionsmedlemmar
 
 * [[Äventyraren Cymbirr]] med
     - [[tjänaren Bryven]].

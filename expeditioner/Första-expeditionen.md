@@ -1,6 +1,6 @@
 Nionde veckan i Rikets år 785.
 
-# Expeditonsmedlemmar
+# Expeditionsmedlemmar
 
 * [[Äventyraren Rolim]] med
     - [[hyrsvärdet Hallmund]] och
@@ -15,7 +15,7 @@ Att ta itu med [[rövarna som härjar längs östra landsvägen|Rykten#upptagna-
 
 # Händelseförlopp
 
-Avresa på morgonen. Reser en halvdag på landsvägen och en halvdag på mindre skogsstigar med Gardas vägledning. Anländer till den övergivna dvärgastaden i skymningen. Rövarnas spår leder till ett mausoleum.
+Avresa på morgonen. Reser en halv dag på landsvägen och en halv dag på mindre skogsstigar med Gardas vägledning. Anländer till den övergivna dvärgastaden i skymningen. Rövarnas spår leder till ett mausoleum.
 
 Äventyrarna lockar ut rövarna i mörkret utanför mausoleet, men rövarna retirerar in igen när Rolim fäller en av dem med sitt kastspjut. Äventyrarna går till anfall innan rövarna hinner omgruppera sig och fäller en rövare till i mausoleets förkammare. De två återstående rövarna flyr in i en sidogång.
 

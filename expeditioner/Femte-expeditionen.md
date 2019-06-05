@@ -1,6 +1,6 @@
 Artonde veckan i Rikets år 785.
 
-# Expeditonsmedlemmar
+# Expeditionsmedlemmar
 
 * [[Äventyraren Iwiljetim]] med
     - [[hyrsvärdet Pafina|kyrkogården]] och
@@ -55,7 +55,7 @@ Pilar sköts, knivar kastades och svärdshugg utdelades. Blod flöt och vättar 
 Pafina krossade ytterligare en vättes skalle innan det var dags för hennes eget huvud att spräckas av morgonstjärnan som ledaren, en jätte till vätte, svingade.
 I kampen var det till sist Iwiljetim som, med Gardas hjälp och under böner till Sol, avslutade den store vättens liv.
 
-Medans äventyrarna återhämtade sig, bad böner för de döda och samlade vättars öron och ägodelar så utforskades även det som gick att utforska.
+Medan äventyrarna återhämtade sig, bad böner för de döda och samlade vättars öron och ägodelar så utforskades även det som gick att utforska.
 Rummet bakom demon-dörren hade använts som bo-plats av vättarna. I mitten av rummet ur ett stort hål i golvet så brann en grön eld som såg ut att komma ifrån underjorden. Här rostades en av deras egna på ett spett över elden och rummet fylldes med en doft av grillat kött.
 
 Bortom rummet med elden fanns en korridor med två dörrar.

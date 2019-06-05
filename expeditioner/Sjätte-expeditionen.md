@@ -1,6 +1,6 @@
 Nittonde veckan i Rikets år 785.
 
-# Expeditonsmedlemmar
+# Expeditionsmedlemmar
 
 * [[Äventyraren Thorsgest]] med
     - [[hyrsvärdet Jomar Fromme]].

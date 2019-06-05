@@ -1,6 +1,6 @@
 Femtonde veckan i Rikets år 785.
 
-# Expeditonsmedlemmar
+# Expeditionsmedlemmar
 
 * [[Äventyraren Tomo]] med
     - [[tjänaren Arryn]].
