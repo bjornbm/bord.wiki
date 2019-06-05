@@ -54,22 +54,3 @@ Thorsgest skakade sans i Jomar och beordrade honom att skjuta en pil på diamant
 
 Thorsgest tömde sin ryggsäck och slängde den över diamanten utan att låta sig fästa blicken vid den. Det debatterades en stund huruvida den borde förstöras och/eller slängas ned i slukhålet för att aldrig mer beskådas, men bestämdes att de inte skulle förhasta sig i frågan.
 
-
-Räkenskaper
-===========
-
-- Jomar hittade 5 s på skelettet.
-- Helpension värdshus två nätter a två personer = 20 s.
-- Jomar, 3 dagar: 30 s.
-- Hammare + 10 spikar: 20 s.
-
-- Helpension värdshus tre nätter a två personer = 30 s
-- Jomar, 3 dagar: 30 s.
-- Lampolja: 1 s.
-
-- Krigaren
-    - Tung rustning
-    - Armband, silver, 2 st a 20 s
-    - 34 silvermynt
-- Stenflisa med guldstrimmor, 20 s
-

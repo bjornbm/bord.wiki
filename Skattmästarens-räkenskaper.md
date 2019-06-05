@@ -63,4 +63,15 @@
 | Knölpåkar, knivar och dylikt                             | 4 st                 | 5 ***s***                  |
 |                                                          | *Värde totalt:*      | *151 **s***                |
 |                                                          | *Tionde:*            | *15 **s***                 |
+|                                                          |                      |                            |
+| **Tjugonde veckan i Rikets år 785**                      |                      |                            |
+| *Bärgade skatter*                                        | *Antal*              | *Värde/styck (uppskattat)* |
+| Silvermynt                                               | 39 st                | 1 ***s***                  |
+| Bredsvärd (begagnad)                                     | 1 st                 | 25 ***s***                 |
+| Svartmålad tung rustning (renoveringsbehov)              | 1 st                 | 40 ***s***                 |
+| Armband av silver (bred)                                 | 2 st                 | 20 ***s***                 |
+| Stenskärva (svart med guldstrimmor)                      | 1 st                 | 15 ***s***                 |
+| Blåskimrande diamant                                     | 1 st                 | Ovärderlig                 |
+|                                                          | *Värde totalt:*      | *159 **s***                |
+|                                                          | *Tionde:*            | *16 **s***                 |
 
