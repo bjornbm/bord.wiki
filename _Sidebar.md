@@ -40,6 +40,7 @@
 * [[Fjärde expeditionen]]
 * [[Femte expeditionen]]
 * [[Sjätte expeditionen]]
+* [[Sjunde expeditionen]]
 
 ### Platser
 
