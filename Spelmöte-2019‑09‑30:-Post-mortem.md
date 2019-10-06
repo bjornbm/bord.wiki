@@ -1,4 +1,10 @@
-Vi hade ett roligt spelmöte med mycket ”diplomati” och förvecklingar.  Här följer lite tankar om mötet – med smärre spoilers – skrivet till spelarna.
+Se även:
+
+- [[Magikern Tims krönika från spelmötet|Spelmöte 2019‑09‑30: Krönika]]
+
+---
+
+Vi hade ett roligt spelmöte med mycket ”diplomati” och förvecklingar.  Här följer lite tankar om mötet – med smärre spoilers – skrivet av spelledaren till spelarna.
 
 Jag tyckte det gick med rask fart i början och att ni rentav kanske hinner rensa ut källaren innan kl 20. Ni hittade tunnorna nästan på en gång och blev även ledda till biblioteket och magiboken tidigt genom en slump (mer om det nedan)!
 
