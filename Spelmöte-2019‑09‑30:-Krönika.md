@@ -1,4 +1,4 @@
-_Nedtecknat av magikern Tim._
+_Nedtecknad av magikern Tim._
 
 ---
 
@@ -32,4 +32,4 @@ Med stora skador och ny kunskap att behärska så tar Tim en välbehövd paus fr
 
 Se även:
 
-- [Spelledarens post mortem](2019‑09‑30:-post-mortem)
+- [[Spelledarens post mortem|Spelmöte 2019‑09‑30: Post mortem]] 
