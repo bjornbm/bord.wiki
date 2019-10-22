@@ -21,7 +21,7 @@ Det jag kan lära mig av det, och av första mötet med den beslöjade statyn (u
 
 # Tankar om regler
 
-Reglerna vi använde igår kan laddar ner härifrån:
+Reglerna vi använde igår kan laddas ner härifrån:
 
 * [Regler](files/2019-10-21_regler.pdf) (PDF i A7-format med länkar)
 * [Rollformulär](files/2019-10-21_rollformular.pdf) (PDF i A4-format för utskrift, innehåller rollformulär i både A7 och A6)
