@@ -29,7 +29,7 @@ Reglerna vi använde igår kan laddar ner härifrån:
 
 ## Ledare
 
-Vi får nog vara mer disciplinerade med den här regeln. Jag tror jag vill att en ledare ger tydliga och specifika order utan att diskussion under ordergivandet. Man måste visa förtroende för sin plan om den ska inspirera/hjälpa, inte tveka! Det var så klart ovant för alla eftersom vi introducerade regeln med en redan ”stark” ledare snarare än att ”värma” upp med lägre UTS.
+Vi får nog vara mer disciplinerade med den här regeln. Jag tror jag vill att en ledare ger tydliga och specifika order utan en massa diskussion under ordergivandet. Man måste visa förtroende för sin plan om den ska inspirera/hjälpa, inte tveka! Det var så klart ovant för alla eftersom vi introducerade regeln med en redan ”stark” ledare snarare än att ”värma” upp med lägre UTS.
 
 
 ## Kastvapen
