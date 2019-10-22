@@ -2,21 +2,21 @@ _Här följer lite tankar om mötet – med smärre spoilers – skrivet av spel
 
 Igår besökte ni mitt favoritrum i Thracien (av de delar jag läst). Tack!
 
-I efterhand tänker jag att jag kanske skulle ha låtit det krälande monstret vara försiktigare, vänta till ni delade upp er och sedan attackera någon som var ensam, för att sedan släpa bort henom om/när hen paralyserats. Men när jag väl lagt ”timern” på bordet var det lite för sent för det. Dock tyckte jag att det blev väldigt lyckat ändå när paralysen ”tog” så bra tillsammans med att liken började vakna. Tärningarna bjöd på rejält med spänning!
+I efterhand tänker jag att jag kanske skulle ha låtit det krälande monstret vara försiktigare, vänta tills ni delade upp er och sedan attackera någon som var ensam, för att sedan släpa bort henom om/när hen paralyserats. Men när jag väl lagt ”timern” på bordet var det lite för sent för det. Dock tyckte jag att det blev väldigt lyckat ändå när paralysen ”tog” så bra tillsammans med att liken började vakna. Tärningarna bjöd på rejält med spänning!
 
-Angående Sigils död: han fick ju slut på KP vilket betyder att han är antingen död eller medvetslös (avgörs genom att pröva KRP). Jag tror att det var tydligt, men jag borde kanske berättat för Valcans spelare hur jag brukar hantera prövningen: jag brukar vänta med att låta tärningsslaget göras till det att någon ”tittar efter”, så att det enda man vet är att ens vän är nere för räkning, men inte huruvida hen är bortom räddning eller ej, vilket kan leda till intressanta val. Därför gjorde vi inget tärningsslag för Sigil. Det blev dock aldrig behov av slaget eftersom skelettets *coup de grâce* otvetydigt gjorde slut på den hjälplöse Sigil.
+Angående Sigils död: han fick ju slut på KP vilket betyder att han är antingen död eller medvetslös (avgörs genom att pröva KRP). Jag tror att det var tydligt, men jag borde kanske berättat hur jag brukar hantera prövningen: jag brukar vänta med att låta tärningsslaget göras tills dess att någon ”tittar efter” hur den fallne mår, så att det enda man vet är att ens vän är nere för räkning men inte huruvida hen är bortom räddning eller ej. Det kan leda till intressanta/svåra val i pressade situation. Därför gjorde vi inget tärningsslag för Sigil, och i slutändan blev det aldrig behov av slaget eftersom skelettets *coup de grâce* otvetydigt gjorde slut på den försvarslöse Sigil.
 
 En intressant fråga är, hade ni handlat annorlunda om jag hade låtit Sigils tillstånd förbli okänt? Hade ni riskerat era liv för möjligheten and kanske kunna rädda honom, när ni redan hade händerna fulla med Garda och Elas?
 
-Det får mig (som sagt) också att tänka att det måste vara därför Elas inte överger Tim. Han vet att Tim trots alla respektlösa gliringar uppskattar honom och värderar hans liv, kanske mer är Elas själv gör. Och även om Tim ber honom gör absurda saker ibland så har han lärt sig att Tim, utan att hysa agg, respekterar när han avböjer. Det finns nog ett värde och en värdighet för Elas i det.
+Det får mig (som jag nämnde) också att tänka att det måste vara därför Elas inte överger Tim. Han vet att Tim trots alla respektlösa gliringar uppskattar honom och värderar hans liv, kanske mer är Elas själv gör. Och även om Tim ber honom gör absurda saker ibland så har han lärt sig att Tim, utan att hysa agg, respekterar när han avböjer. Det finns nog ett värde och en värdighet för Elas i det.
 
 
 
-# Spoiler om björnen som spelat ut sin roll
+# Spoiler om björnen (som spelat ut sin roll)
 
-Björnen var en försvarsanordning för stamfolket. Det var tänkt att skattkammarens försvarare skulle släppa ut den vid behov för att slå tillbaka angripare. Det hann de aldrig göra innan ni övermannade dem under den förra expeditionen dit. Eller, de visste ju att ni var på väg men valde att vänta och se om de skulle behöva björnen innan de släppte ut den. Det blev deras sista misstag och därför var björnen kvar, instängd och utsvulten.
+Björnen var en försvarsanordning för stamfolket. Det var tänkt att skattkammarens försvarare skulle släppa ut den vid behov för att slå tillbaka angripare. Det hann de aldrig göra innan ni övermannade dem under den förra expeditionen dit. Eller snarare: de visste ju att ni var på väg men valde att vänta och se om de skulle behöva björnen innan de släppte ut den. Det blev deras sista misstag och därför var björnen kvar, instängd och utsvulten, när ni återvände.
 
-Det jag kan lära mig av det, och av första mötet med den beslöjade statyn under andra expeditionen till Thracien, är väl att striderna avgörs så snabbt att det gäller att ”aktivera” alla offensiva tillgångar snarast!
+Det jag kan lära mig av det, och av första mötet med den beslöjade statyn (under andra expeditionen till Thracien), är väl att striderna avgörs så snabbt att alla offensiva ”tillgångar” bör aktiveras snarast!
 
 
 # Tankar om regler
