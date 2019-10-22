@@ -4,9 +4,11 @@ Se även:
 
 ---
 
-Vi hade ett roligt spelmöte med mycket ”diplomati” och förvecklingar.  Här följer lite tankar om mötet – med smärre spoilers – skrivet av spelledaren till spelarna.
+_Här följer lite tankar om mötet – med smärre spoilers – skrivet av spelledaren till spelarna._
 
-Jag tyckte det gick med rask fart i början och att ni rentav kanske hinner rensa ut källaren innan kl 20. Ni hittade tunnorna nästan på en gång och blev även ledda till biblioteket och magiboken tidigt genom en slump (mer om det nedan)!
+Vi hade ett roligt spelmöte med mycket ”diplomati” och förvecklingar.
+
+Jag tyckte det gick med rask fart i början och tänkte att ni rentav kanske hinner rensa ut källaren innan kl 20. Ni hittade tunnorna nästan på en gång och blev även ledda till biblioteket och magiboken tidigt genom en slump (mer om det nedan)!
 
 Tims magi fick inte riktigt skina det här spelmötet. Oddsen att ingen att de fyra vättarna skulle somna där vid andra försöket var en 1 mot 255 (0.4 %) så jäklar vilken otur! Jag måste dock säga att det kanske var tur att Tim inte lyckades söva Mudagog vid första försöket, för utan Mudagog som la band på dem är det möjligt att de gett sig på Tim och huggit ner honom genast (eller flytt). Mudagog ville ju inte döda Tim, vilket är varför han inte lät sina fränder ränna sina knivar igenom honom. Han hoppades att han skulle kunna klubba Tim till lydnad, men Tim var för envis (för sitt eget bästa?).
 
