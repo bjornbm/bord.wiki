@@ -3,10 +3,10 @@ Första expeditionen till Thracien.
 # Expeditionsmedlemmar
 
 * Barbaren Turak med
-  - Vägvisaren Ralocan och
-  - Hyrsvärdet Trisbella
+  - vägvisaren Ralocan och
+  - hyrsvärdet Trisbella.
 * Nekromantikern Tim med
-  - Livvakten (hyrsvärdet) Elas
+  - livvakten (hyrsvärdet) Elas
 
 # Händelseförlopp
 
