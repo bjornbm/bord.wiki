@@ -4,7 +4,7 @@ Första expeditionen till Thracien.
 
 * Barbaren Turak med
   - vägvisaren Ralocan och
-  - hyrsvärdet Trisbella.
+  - hyrsvärdet Bryven.
 * Nekromantikern Tim med
   - livvakten (hyrsvärdet) Elas.
 
