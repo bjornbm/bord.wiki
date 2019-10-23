@@ -6,7 +6,7 @@ Första expeditionen till Thracien.
   - vägvisaren Ralocan och
   - hyrsvärdet Trisbella.
 * Nekromantikern Tim med
-  - livvakten (hyrsvärdet) Elas
+  - livvakten (hyrsvärdet) Elas.
 
 # Händelseförlopp
 
