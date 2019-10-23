@@ -4,7 +4,7 @@
 
 3.  Tjänaren Thidrik (nivå 0) kom från barbarländerna i öster och ville uppleva äventyr och spänning. Under [[sjunde expeditionen]] utlöste han en giftpilsfälla när han flydde i panik. Han är begravd i byn Lotra.
 
-4.  Följeslagaren Trisbella mötte en plötslig död i gralvättarnas grotta när en varelse utan förvarning svepte ned från mörkret bland stalktiterna och bet av hennes huvud. Hennes kropp brändes på ett bål på klippan ovanför grottöppningen. 
+4.  Följeslagaren Trisbella mötte en plötslig död i gralvättarnas grotta när ett monster utan förvarning svepte ned från mörkret bland stalktiterna och bet av hennes huvud. Hennes kropp brändes på ett bål på klippan ovanför grottöppningen. 
 
 5.  Hyrsvärdet Sigil paralyserades av en krälande monster i den Trasiska underjorden, varpå ett återuppväckt skelett slet strupen av den försvarslöse kämpen. Hans kropp övergavs i det underjordiska bårhus (passande nog?) där han dog medan hans vänner flydde för sina liv.
 
