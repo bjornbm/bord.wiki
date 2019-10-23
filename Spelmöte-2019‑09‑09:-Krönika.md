@@ -2,7 +2,7 @@ Andra expeditionen till Thracien (del 1).
 
 # Expeditionsmedlemmar
 
- * Barbaren Turak med
+* Barbaren Turak med
   - följeslagaren Bryven.
 * Nekromantikern Tim med
   - livvakten (hyrsvärdet) Elas.
@@ -10,7 +10,7 @@ Andra expeditionen till Thracien (del 1).
   - specialisten Gero.
 * Äventyraren Corin med
   - följeslagaren Elmas och
-  - följeslagaren Pafina
+  - följeslagaren Pafina.
 
 # Händelseförlopp
 
