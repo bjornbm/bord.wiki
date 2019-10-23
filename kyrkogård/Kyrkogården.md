@@ -8,7 +8,7 @@
 
 5.  Följeslagaren Trisbella mötte en plötslig död i gralvättarnas grotta när ett monster utan förvarning svepte ned från mörkret bland stalktiterna och bet av hennes huvud. Hennes kropp brändes på ett bål på klippan ovanför grottöppningen. 
 
-6.  Hyrsvärdet Sigil paralyserades av en krälande monster i den Trasiska underjorden, varpå ett återuppväckt skelett slet strupen av den försvarslöse kämpen. Hans kropp övergavs i det underjordiska bårhus (passande nog?) där han dog medan hans vänner flydde för sina liv.
+6.  Hyrsvärdet Sigil paralyserades av en krälande monster i den Traciska underjorden, varpå ett återuppväckt skelett slet strupen av den försvarslöse kämpen. Hans kropp övergavs i det underjordiska bårhus (passande nog?) där han dog medan hans vänner flydde för sina liv.
 
 ***
 
