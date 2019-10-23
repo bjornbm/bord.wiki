@@ -16,7 +16,7 @@ Tim, som kände till stamfolkets språk, väckte och förhörde en av dem. Även
 
 Nästa morgon sände de fram Ralocan för att rekognosera. Han rapporterade att nya vakter utposterats vid byggnaden och de bestämde sig för att närma sig från en annan riktning. De cirkulerade runt byggnaden motsols på några hundra meters avstånd, väl utom synhåll i den täta vegetation, och stötte på ett stort fundament efter en byggnad intill en övervuxen väg. På fundamentet fann de en bred trappa nedåt.
 
-De följde trappan ned i underjorden och nådde ett kvadratisk rum med golvet täckt av hal fladdermusavföring (och det höga taket täckt av fladdermöss). Rummet hade en utsmyckat öppning i väggen motsatt trappan och en korridor i vardera av de andra väggarna.
+De följde trappan ned i underjorden och nådde ett kvadratisk rum med golvet täckt av hal fladdermusavföring (och det höga taket täckt av fladdermöss). Rummet hade en utsmyckad öppning i väggen motsatt trappan och en korridor i vardera av de andra väggarna.
 
 Gruppen prövade först den vänstra korridoren som snart visade sig vara en återvändsgränd. Den undersöktes noggrant men inga dolda dörrar eller liknande kunde finnas.
 
