@@ -4,7 +4,6 @@
 
 * [[Tjänaren Arryn]] (nivå 1, slutat)
 * [[Tjänaren Bryven]] (nivå 1)
-* [[Tjänaren Trisbella]] (nivå 1)
 
 ### Vägvisare
 
