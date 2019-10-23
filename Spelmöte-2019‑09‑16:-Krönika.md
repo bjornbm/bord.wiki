@@ -2,12 +2,12 @@ Andra expeditionen till Thracien (del 2).
 
 # Expeditionsmedlemmar
 
- * Barbaren Turak med
+* Barbaren Turak med
   - följeslagaren Bryven.
 * Nekromantikern Tim med
   - livvakten (hyrsvärdet) Elas.
 * Krigaren Tomo med
-  - specialisten Gero.
+  - följeslagaren Gero.
 
 # Händelseförlopp
 
