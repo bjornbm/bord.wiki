@@ -1,6 +1,6 @@
 # Expeditionens syfte
 
-Att finna en helgedom som kan lyfta [[Bryvens förbannelse|Spelmöte 2019‑09‑16: Krönika]] samt att återbörda sierskan Grisweldas förlorade bägare som stulits av de så kallade gralvättarna.
+Att finna en helgedom som kan lyfta [[Bryvens förbannelse|Spelmöte 2019‑09‑16: Krönika]] samt att återbörda sierskan Grisweldas förlorade bägare som stulits av de så kallade Gralvättarna.
 
 # Expeditionsmedlemmar
 
@@ -11,7 +11,7 @@ Att finna en helgedom som kan lyfta [[Bryvens förbannelse|Spelmöte 2019‑09�
 
 # Händelseförlopp
 
-Fann gralvättarnas grotta. Gral och dödskalle klottrade vid ingången. Stormade och dräpte krypskyttarna som vaktade ingången.
+Fann Gralvättarnas grotta. Gral och dödskalle klottrade vid ingången. Stormade och dräpte krypskyttarna som vaktade ingången.
 
 Följde en mindre nyttjad grottgång rakt fram istället för att följa vättespåren som ledde åt höger. Två rocka-liknande varelser svepte plötsligt ner från skuggorna bland stalktiterna mot fackelbärarna Bryven och Trisbella. Turak, som var den ende som uppmärksammade monstren lyckades försvara Bryven medan Trisbella dog omedelbart. Varelserna jagades ned och Trisbellas kropp brändes på bål på en klippavsats ovanför grottans ingång. Under begravningen sågs en flock vargar lämna grottan.
 
