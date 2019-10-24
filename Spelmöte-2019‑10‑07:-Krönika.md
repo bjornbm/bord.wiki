@@ -1,13 +1,13 @@
 # Expeditionens syfte
 
-Att finna en helgedom som kan lyfta [[Spelmöte 2019‑09‑16: Krönika|Bryvens förbannelse]] samt att återbörda siaren Grisweldas förlorade bägare som stulits av de så kallade gralvättarna.
+Att finna en helgedom som kan lyfta [[Bryvens förbannelse|Spelmöte 2019‑09‑16: Krönika]] samt att återbörda sierskan Grisweldas förlorade bägare som stulits av de så kallade gralvättarna.
 
 # Expeditionsmedlemmar
 
 - Barbaren Turak med
   - följeslagaren Bryven.
 - Äventyraren Tyrax den Hese med
-  - följeslagaren Trisbella (vila i frid).
+  - följeslagaren Trisbella ([[vila i frid|kyrkogården]]).
 
 # Händelseförlopp
 
@@ -21,7 +21,7 @@ De fortsatte över en underjordisk bäck och kom till en hög med skräp och en 
 
 Turak hörde en röst på andra sidan dörren beklaga sig över sin förlorade gral och rusade in ruskade om den förargade vätten. Hennes tama apa såg inte på detta med blida ögon och gav sig genast på Turak som var på håret att fällas i den korta men intensiva strid som utbröt. Tre vättar till anslöt sig till striden men flydde när de såg att både deras ledare och hennes apan dräpt. Tyrax jagade efter dem och fällde dem med svärd och pilar.
 
-Efter att ha plåstrat om Turak, vilat upp sig och plundrat vättarnas tillhåll så korsade de en underjordisk flod på vättarnas flotte. På andra sidan floden fanns en stor grottsal och vargarna numera tomma lya. I en nisch finner de en staty av den glömda gudinnan Balatu. Turak och Bryven bränner varsin fackla i offerskålen statyn håller. Förbannelsen Bryven [[Spelmöte 2019‑09‑16: Krönika|ådrog sig i Thracien]] lyfts.
+Efter att ha plåstrat om Turak, vilat upp sig och plundrat vättarnas tillhåll så korsade de en underjordisk flod på vättarnas flotte. På andra sidan floden fanns en stor grottsal och vargarna numera tomma lya. I en nisch finner de en staty av den glömda gudinnan Balatu. Turak och Bryven bränner varsin fackla i offerskålen statyn håller. Förbannelsen Bryven [[ådrog sig i Thracien|Spelmöte 2019‑09‑16: Krönika]] lyfts.
 
 De fortsätter framåt och kommer ut ur ”den högra gången” de undvikit tidigare och tar sig ut ur grottan. De för med sig Tomas till hans husbonde Roshan, ”Gröna dungens väktare”, som är mycket tacksam och bjuder på mat och låter dem vila upp sig i hans stuga. Medan de är där gengäldar han deras tjänst genom att delge dem ett urval av hans ämbetes hemligheter.
 
