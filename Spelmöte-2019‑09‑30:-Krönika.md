@@ -1,6 +1,14 @@
-_Nedtecknad av magikern Tim._
+# Expeditionsmedlemmar
 
----
+- Nekromantikern Tim med
+  - livvakten (hyrsvärdet) Elas.
+- Äventyraren Goren.
+
+
+# Händelseförlopp
+
+_Nedtecknad av nekromantikern Tim._
+
 
 Äventyr: Bland vin och böcker
 
@@ -28,8 +36,7 @@ Tim följer med sina kamrater till biblioteket och hoppas innerligt att Mudagog 
 
 Med stora skador och ny kunskap att behärska så tar Tim en välbehövd paus from äventyrandet för att finna nya krafter och andra förmågor.
 
----
 
-Se även:
+# Se även
 
 - [[Spelledarens post mortem|Spelmöte 2019‑09‑30: Post mortem]] 
