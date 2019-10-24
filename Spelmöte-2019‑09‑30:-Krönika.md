@@ -12,7 +12,7 @@ De begav sig och kom fram någon gång runt middagstid dagen därpå. De fann en
 
 När de kom ner för trappan så hörde de ett skrik som kom från den västra gången, Tim argumenterade att det borde vara smart att hitta och lösa det problemet innan det kunde komma till fara senare. De hittade en dörr som gick att öppna, tydligen var detta ett bo för skalbaggar som forsade likt en flod över våra hjältar och Tim. Tim stod helt stilla då detta inte var första gången han fick insekter över sig och var den enda som inte tappade bort sig. Goren och Elas var lite vimsiga på var de var när väl floden av insekter var över.
 
-De undersökte rummet men fann inget av värde, de hittade ett till rum och där fann de vintunnorna som Goren hade letat efter. Tim ville inte mista sin sköl…kamrat då han antog att det fortfarande fanns faror som lurade i gångarna. Goren sa att denne ville hjälpa till då Tim hade varit snäll nog att hjälpa honom.
+De undersökte rummet men fann inget av värde, de hittade ett till rum och där fann de vintunnorna som Goren hade letat efter. Tim ville inte mista sin sköl…kamrat då han antog att det fortfarande fanns faror som lurade i gångarna. Goren sa att denne ville hjälpa till då Tim hade varit snäll nog att hjälpa honom. För säkerhets skull barrikaderade de ett hål där väggen rasat med trasiga vintunnor och annan bråte.
 
 De begav sig vidare och fan ett rum med en bassäng mitt i rummet. De hörde viskade i en gång som låg i andra änden av rummet varav ett svar kom när Tim ropade ”HALLÅ!”. En kort man med vassa tänder svarade honom, mannen som var en vätte och hette Mudagog svarade ”Vem går där?”.
 
