@@ -3,8 +3,6 @@
 * [[2019 säsong 1]]
 * [[2019 säsong 2]]
 
-### [[Bidra till wikin]]
-
 ### Obligatorisk läsning
 
 * [[Vad du kan förvänta dig]]
@@ -23,3 +21,5 @@
 ### Övrigt
 
 * [[Kyrkogården]]
+
+### [[Bidra till wikin]]
