@@ -23,4 +23,4 @@ Under tiden hade även Bryven drabbats av en förbannelse när hon vidrörde den
 
 Tim släpade ut Turak i korridoren utanför, och denne vaknade snart till. Han rusade genast in igen för att rädda Bryven men sövdes åter. Snart vädrades dock den flyktiga gasen ut genom korridoren och till grottsalen och alla kvicknade till.
 
-Skatterna de funnit fördelades och de beslöt sig för inte vidare utmana ödet den här gången innan de hunnit njuta lite av förtjänsten.
+Skatterna de funnit fördelades och de beslöt sig för inte vidare utmana ödet den här gången innan de hunnit njuta lite av förtjänsten. De begav sig tillbaka till det cirkulära rummet med den beslöjade statyn för att vila upp sig och fann där några stora råttor som snabbt dräptes och/eller jagades på flykt. Efter en händelselös vila (förutom ljud av vingslag utanför dörren under Bryvens vaktpass) begav de sig tillbaka över hängbron, upp ur underjorden, och tillbaka till civilisationen.
