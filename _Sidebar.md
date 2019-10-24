@@ -1,7 +1,7 @@
 ### [[Hemsidan|Home]] ([[Home]])
 
-* [[2019 säsong 1]]
-* [[2019 säsong 2]]
+* [[2019 säsong 1 (vår)]]
+* [[2019 säsong 2 (höst)]]
 
 ### Obligatorisk läsning
 
@@ -15,8 +15,8 @@
 
 ### Spelrapporter
 
-* [[Våren 2019|2019 säsong 1]]
-* [[Hösten 2019|2019 säsong 2]]
+* [[Våren 2019|2019 säsong 1 (vår)]]
+* [[Hösten 2019|2019 säsong 2 (höst)]]
 
 ### Övrigt
 
