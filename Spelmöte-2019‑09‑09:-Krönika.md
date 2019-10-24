@@ -9,8 +9,8 @@ Andra expeditionen till Thracien (del 1).
 * Krigaren Tomo med
   - specialisten Gero.
 * Äventyraren Corin med
-  - följeslagaren Elmas och
-  - följeslagaren Pafina.
+  - följeslagaren Pafina och
+  - följeslagaren Elmas ([[vila i frid|kyrkogården]]).
 
 # Händelseförlopp
 
