@@ -1,5 +1,8 @@
 ### [[Hemsidan|Home]] ([[Home]])
 
+* [[2019 säsong 1]]
+* [[2019 säsong 2]]
+
 ### [[Bidra till wikin]]
 
 ### Obligatorisk läsning
@@ -9,41 +12,14 @@
 
 ### Nyttig läsning
 
-* [[Rollpersonerna och spelvärlden]]
-* [[Guide till spelvärlden]]
 * [[Regelsystem]]
 * [[Överlevnadshandbok]]
 
-### Karaktärer
+### Spelrapporter
 
-* [[Äventyraren Cymbirr]]
-* [[Äventyraren Rolim]]
-* [[Äventyraren Iwiljetim]]
-* [[Äventyraren Svinulf]]
-* [[Äventyraren Thorsgest]]
-* [[Äventyraren Tialha]]
-* [[Äventyraren Tomo]]
-* [[Äventyraren Tyrax den hese]]
-* [[Äventyraren Valcan]]
-* [[Hantlangare]]
-* [[Friherrens skattmästare]]
+* [[Våren 2019|2019 säsong 1]]
+* [[Hösten 2019|2019 säsong 2]]
+
+### Övrigt
+
 * [[Kyrkogården]]
-
-### Expeditioner
-
-* [[Rykten]]
-* [[Uppdrag]]
-* [[Skattmästarens räkenskaper]]
-* [[Första expeditionen]]
-* [[Andra expeditionen]]
-* [[Tredje expeditionen]]
-* [[Fjärde expeditionen]]
-* [[Femte expeditionen]]
-* [[Sjätte expeditionen]]
-* [[Sjunde expeditionen]]
-
-### Platser
-
-* [[Demondyrkarnas by]]
-* [[Ormfolkets gravkammare]]
-* [[Solklostret]]
