@@ -1,5 +1,5 @@
 Det här är den provisoriska hemsidan/wikin för ett [öppet rollspelsbord](http://thealexandrian.net/wordpress/38643/roleplaying-games/open-table-manifesto) i Örebro.
-[[Spelvärlden|rollpersonerna och spelvärlden]] är en pastisch av fantasytroper och spelets fokus ligger på ”grottkrälande” inspirerat av [OSR](https://en.wikipedia.org/wiki/Old_School_Revival)-rörelsen (men med annat [[regelsystem]]).
+Spelvärlden är en pastisch av fantasytroper och spelets fokus ligger på ”grottkrälande” inspirerat av [OSR](https://en.wikipedia.org/wiki/Old_School_Revival)-rörelsen (men med annat [[regelsystem]]).
 
 Nybörjare är mycket välkomna. Läs gärna en [[kort introduktion till rollspel]] och/eller [Wikipedias sida om rollspel](https://sv.wikipedia.org/wiki/Rollspel) om du inte är bekant med bordsrollspel sedan tidigare.
 
@@ -7,9 +7,13 @@ Erfarna/avancerade rollspelare bör inte ha alltför höga [[förväntningar|vad
 
 Om du är tror att du kan vara intresserad av att spela så läs gärna mer om:
 
-* [[Rollpersonerna och spelvärlden]]
 * [[Vad du kan förvänta dig]]
 * [[Vad som förväntas av dig]]
+
+Du kan också läsa spelkrönikor från tidigare spelmöten för att få en uppfattning om vad som händer vid bordet:
+
+* [[2019 säsong 1 (vår)]]
+* [[2019 säsong 2 (höst)]]
 
 ***
 
