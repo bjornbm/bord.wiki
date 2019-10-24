@@ -1,4 +1,4 @@
-Huvudfokus under hösten 2019 ligger på utforskandet på de underjordiska resterna av den [thraciska civilisationen](https://en.wikipedia.org/wiki/The_Caverns_of_Thracia), som uppenbarligen är befästa av både djurmän och aggressivt stamfolk.
+Huvudfokus under hösten 2019 ligger på utforskandet av de underjordiska resterna av den [thraciska civilisationen](https://en.wikipedia.org/wiki/The_Caverns_of_Thracia), som uppenbarligen är befästa av både djurmän och aggressivt stamfolk.
 
 * [[Spelmöte 2019‑09‑04: Krönika]]
 * [[Spelmöte 2019‑09‑09: Krönika]]
