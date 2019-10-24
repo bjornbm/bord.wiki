@@ -15,8 +15,8 @@
 
 ### Spelrapporter
 
-* [[Våren 2019|2019 säsong 1 (vår)]]
-* [[Hösten 2019|2019 säsong 2 (höst)]]
+* [[2019 säsong 1 (vår)]]
+* [[2019 säsong 2 (höst)]]
 
 ### Övrigt
 
