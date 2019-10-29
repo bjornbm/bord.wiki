@@ -10,6 +10,8 @@
 
 6.  Hyrsvärdet Sigil paralyserades av ett krälande monster i den thraciska underjorden, varpå ett återuppväckt skelett slet strupen av den försvarslöse kämpen. Hans kropp övergavs i det underjordiska bårhus (passande nog?) där han dog medan hans vänner flydde för sina liv.
 
+7.  Hyrsvärdet Arnora höggs ner av djurmän i den thraciska underjorden, hennes liv spilt av hennes arbetsgivares övermod och oförsiktighet. Arnoras kropp lämnades att ruttna tillsammans med hennes banemäns.
+
 ***
 
 [![Harry Clarke. Illustration for Edgar Allan Poe's story "The Premature Burial", published in 1919.](https://upload.wikimedia.org/wikipedia/commons/f/fd/PrematureBurial-Clarke.jpg)](https://commons.wikimedia.org/wiki/File:PrematureBurial-Clarke.jpg)
