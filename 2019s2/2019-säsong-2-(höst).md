@@ -7,3 +7,7 @@ Huvudfokus under hösten 2019 ligger på utforskandet av de underjordiska rester
 * [[Spelmöte 2019‑10‑07: Krönika]]
 * Spelmöte 2019‑10‑21: Krönika ([[post mortem|Spelmöte 2019‑10‑21: Post mortem]])
 * Spelmöte 2019‑10‑28: Krönika ([[post mortem|Spelmöte 2019‑10‑28: Post mortem]])
+
+---
+
+[![The Caverns of Thracia (1979)](https://upload.wikimedia.org/wikipedia/en/b/bc/The_Caverns_of_Thracia.jpg)](https://en.wikipedia.org/wiki/File:The_Caverns_of_Thracia.jpg)
