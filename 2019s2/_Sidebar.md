@@ -1,7 +1,7 @@
 ### [[Hemsidan|Home]] ([[Home]])
 
 * [[2019 säsong 1 (vår)]]
-* 2019 säsong 2 (höst)
+* [[2019 säsong 2 (höst)]]
 
 ### Obligatorisk läsning
 
@@ -23,6 +23,7 @@
 * [[Spelmöte 2019‑10‑07: Krönika]]
 * Spelmöte 2019‑10‑21: Krönika
 * [[Spelmöte 2019‑10‑21: Post mortem]]
+* [[Spelmöte 2019‑10‑28: Post mortem]]
 
 ### Övrigt
 

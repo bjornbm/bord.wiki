@@ -1,6 +1,6 @@
 ### [[Hemsidan|Home]] ([[Home]])
 
-* 2019 säsong 1 (vår)
+* [[2019 säsong 1 (vår)]]
 * [[2019 säsong 2 (höst)]]
 
 ### Obligatorisk läsning
