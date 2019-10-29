@@ -6,3 +6,4 @@ Huvudfokus under hösten 2019 ligger på utforskandet av de underjordiska rester
 * [[Spelmöte 2019‑09‑30: Krönika]] ([[post mortem|Spelmöte 2019‑09‑30: Post mortem]])
 * [[Spelmöte 2019‑10‑07: Krönika]]
 * Spelmöte 2019‑10‑21: Krönika ([[post mortem|Spelmöte 2019‑10‑21: Post mortem]])
+* Spelmöte 2019‑10‑28: Krönika ([[post mortem|Spelmöte 2019‑10‑28: Post mortem]])
