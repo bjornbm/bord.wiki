@@ -20,7 +20,7 @@ De följde trappan ned i underjorden och nådde ett kvadratisk rum med golvet t�
 
 Gruppen prövade först den vänstra korridoren som snart visade sig vara en återvändsgränd. Den undersöktes noggrant men inga dolda dörrar eller liknande kunde finnas.
 
-Sedan provade de den högra korridoren där de, efter några krökar, utlöste en spjutfälla. Två spjut sköts ut ur en vägg och ett träffade Ralocan som skrikandes föll ihop. Turak, som var främst i ledet hörde hur någon eller något runt nästa hör reagerade på oljudet och rusade iväg. Han valde att inte ta upp jakten omedelbart med Ralocon fallen. Det visade sig dock att spjutet inte tagit så illa på Ralocan som han trodde och han var snart på fötter igen efter lite omplåstring och en vätskepaus där i korridoren.
+Sedan provade de den högra korridoren där de, efter några krökar, utlöste en spjutfälla. Två spjut sköts ut ur en vägg och ett träffade Ralocan som skrikandes föll ihop. Turak, som var främst i ledet, hörde hur någon eller något runt nästa hörn reagerade på oljudet och avlägsnade sig. Turak valde att inte ta upp jakten omedelbart med Ralocon fallen. Det visade sig dock att spjutet inte tagit så illa på Ralocan som han trodde och han var snart på fötter igen efter lite omplåstring och en vätskepaus där i korridoren.
 
 De fortsatte runt nästa hörn och kom till en dubbeldörr på korridorens ena sida. Turak sparkade vårdslöst upp den och stod öga mot öga med en förvarnad och väl förberedd patrull djurfolk; 7 män med hyenahuvuden och -päls på överkroppen.
 
