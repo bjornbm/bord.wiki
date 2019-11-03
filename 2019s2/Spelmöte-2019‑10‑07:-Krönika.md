@@ -6,7 +6,7 @@ Att finna en helgedom som kan lyfta [[Bryvens förbannelse|Spelmöte 2019‑09�
 
 - Barbaren Turak med
   - följeslagaren Bryven.
-- Äventyraren Tyrax den Hese med
+- Äventyraren Tyrax den hese med
   - följeslagaren Trisbella ([[vila i frid|kyrkogården]]).
 
 # Händelseförlopp
