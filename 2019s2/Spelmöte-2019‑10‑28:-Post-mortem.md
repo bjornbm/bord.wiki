@@ -1,3 +1,9 @@
+Se även:
+
+- [[Krönikan från spelmötet|Spelmöte 2019‑10‑28: Krönika]]
+
+---
+
 _Här följer lite tankar om mötet – med smärre spoilers – skrivet av spelledaren till spelarna._
 
 Idag mest tankar om vad jag hade kunnat göra annorlunda och bättre, för det är ju så man lär sig.
