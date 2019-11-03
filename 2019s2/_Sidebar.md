@@ -19,11 +19,9 @@
 * [[Spelmöte 2019‑09‑09: Krönika]]
 * [[Spelmöte 2019‑09‑16: Krönika]]
 * [[Spelmöte 2019‑09‑30: Krönika]]
-* [[Spelmöte 2019‑09‑30: Post mortem]]
 * [[Spelmöte 2019‑10‑07: Krönika]]
-* Spelmöte 2019‑10‑21: Krönika
-* [[Spelmöte 2019‑10‑21: Post mortem]]
-* [[Spelmöte 2019‑10‑28: Post mortem]]
+* [[Spelmöte 2019‑10‑21: Krönika]]
+* Spelmöte 2019‑10‑28: Krönika
 
 ### Övrigt
 

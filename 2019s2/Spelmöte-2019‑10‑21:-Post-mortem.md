@@ -1,3 +1,9 @@
+Se även:
+
+- [[Krönikan från spelmötet|Spelmöte 2019‑10‑21: Krönika]]
+
+---
+
 _Här följer lite tankar om mötet – med smärre spoilers – skrivet av spelledaren till spelarna._
 
 Igår besökte ni mitt favoritrum i Thracien (av de delar jag läst). Tack!
