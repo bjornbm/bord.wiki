@@ -13,13 +13,11 @@ Femte expeditionen till Thracien.
 
 Nekromantikern Tim förslog att de skulle söka plundra den skattkista som Tyrax den hese och Yri sett i bårhuset under [[förra expeditionen till Thracien|Spelmöte 2019‑10‑28: Krönika]]. De begav sig därför till den låga svarta byggnaden som är ingången till stamfolkets dödsdyrkartempel.
 
-Runt byggnaden låg döda djurfolks färska lik strödda på djungelns golv. Ett hundmanshuvud satt spetsat på ett spjut framför ingången, uppenbarligen som en varning.
+Runt byggnaden fann de döda djurfolks färska lik strödda på djungelns golv. Ett hundmanshuvud satt spetsat på ett spjut framför ingången, uppenbarligen som en varning.
 
 Nere i templet hörde de snart mässande från offerhyllan och kände doften av rökelse. Vigot gjorde sig osynlig med en besvärjelse och smög för att undersöka. Han såg en stor skara dödsdyrkare som höll någon form av gudstjänst eller ceremoni vid offerhyllan.
 
-Tim mindes att han under [[tredje expeditionen till Thracien|Spelmöte 2019‑10‑21: Krönika]] funnit en förmodad bakväg till bårhuset som inte gick via offerhyllan. Han besvärjade fram en illusion som tillät hela gruppen att smyga till jättegrävlingens lya utan att upptäckas av dödsdyrkarnas vakter.
-
-I den stinkande lyan blev de snart upptäcka och attackerade av grävlingen som effektivt nedgjordes men inte förrän den bitit Tomo illa.
+Tim mindes att han under [[tredje expeditionen till Thracien|Spelmöte 2019‑10‑21: Krönika]] funnit en förmodad bakväg till bårhuset som inte gick via offerhyllan. Han besvärjade fram en illusion som tillät hela gruppen att smyga till jättegrävlingens lya utan att upptäckas av dödsdyrkarnas vakter. I den stinkande lyan blev de snart upptäcka och attackerade av grävlingen som effektivt nedgjordes men inte förrän den bitit Tomo illa.
 
 I den innersta delen av lyan blev stanken överväldigande och allas magar utom Tims vände sig. Efter en del sökande fann Tim till sist utgången han förmodat fanns bakom grävlingens avträde. Med hjälp av gamla rustningsdelar som låg spridda i lyan frilade de dörren och kom in i den lönngång som i sin tur mynnade ut i änden på en korridor, mittemot dörren till bårhuset. Dörren var fortfarande barrikaderad med repet som lämnats där av [[tredje expeditionen|Spelmöte 2019‑10‑21: Krönika]].
 
