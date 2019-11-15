@@ -25,9 +25,7 @@ I den innersta delen av lyan blev stanken överväldigande och allas magar utom 
 
 Dödsdyrkarnas mässande hördes ifrån andra änden av korridoren och snart hördes även desperata rop på nåd följda av ett fasansfullt skrik. Tomo moraliska kompass hindrade honom från att låta vad det nu var som pågick fortgå och han rusade (till Tims stora förtret) iväg mot offerhyllan med svärdet draget. De andra följde motvilligt efter.
 
-På stenbron mellan korridoren och offerhyllan var falluckan fortfarande öppen och Tomo valde att springa på den smala broremsan bredvid luckan. Församlingens vakter såg häpet på när den skrikande krigaren tappade fotfästet på en lös sten och föll handlöst ned mot forsen som dånade i mörkret därunder.
-
-Karli som varit strax bakom Tomo då denne försvann kom på andra tankar och beslöt stanna på äventyrarnas sida om falluckan.
+På stenbron mellan korridoren och offerhyllan var falluckan fortfarande öppen och Tomo valde att springa på den smala broremsan bredvid luckan. Församlingens vakter såg häpet på när den skrikande krigaren tappade fotfästet på en lös sten och föll handlöst ned mot forsen som dånade i mörkret därunder. Karli som varit strax bakom Tomo då denne försvann kom på andra tankar och beslöt stanna på äventyrarnas sida om falluckan.
 
 Mässandet upphörde och dödsdyrkarnas överstepräst begärda att inkräktarna skull identifiera sig. Vigot lät diplomatiskt sin pil vara kvar på bågsträngen, men Tim svarade högmodigt att han dödat deras gud och nu även skulle döda dem, varpå han sövde ett antal av dödsdyrkarna med en besvärjelse.
 
