@@ -24,7 +24,7 @@ Ibland hoppar jag också över ett slumpmöte eller fiende jag rullar för att d
 
 # ”Områden” och vapen
 
-Jag önskar att jag var bättre på att ta hänsyn till olika sorters ”områden” och hur de påverkar vapen. Det glöms ofta bort av mig. Ni är mer än välkomna att påpeka för mig när ni tycker att ni borde få fördel, exempelvis när Tyrak slogs med kortsvärd i den smala lönngången, men jag inser också att ni kanske inte ens har koll på hur den regeln funkar… min tanke har ju varit att jag ska ta upp den (och andra regler) i spel då det blir relevant så att ni lär er dem på så sätt, men det funkar ju inte om jag glömmer bort dem själv!
+Jag önskar att jag var bättre på att ta hänsyn till olika sorters ”områden” och hur de påverkar vapen. Det glöms ofta bort av mig. Ni är mer än välkomna att påpeka för mig när ni tycker att ni borde få fördel, exempelvis när Tyrax slogs med kortsvärd i den smala lönngången, men jag inser också att ni kanske inte ens har koll på hur den regeln funkar… min tanke har ju varit att jag ska ta upp den (och andra regler) i spel då det blir relevant så att ni lär er dem på så sätt, men det funkar ju inte om jag glömmer bort dem själv!
 
 
 # Smartare fiender
