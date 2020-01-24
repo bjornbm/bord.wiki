@@ -1,6 +1,6 @@
 Här följer tankar om mötet – skrivet av spelledaren till spelarna. Jag använder rollpersonernas namn istället för spelarnas nedan ifall att någon föredrar att vara anonym på internet.
 
-Efter att vi suttit och spelat ihop i fyra timmar hoppas jag att ni är villiga att ta tio minuter av era liv att lästa nedanstående och ge mig feedback. Jag har skrivit några specifika frågor till er men ni kommentarer är förstås välkomna på allt jag skrivit!
+Efter att vi suttit och spelat ihop i fyra timmar hoppas jag att ni är villiga att ta tio minuter av era liv att läsa nedanstående och ge mig feedback. Jag har skrivit några specifika frågor till er men ni kommentarer är förstås välkomna på allt jag skrivit!
 
 ---
 
@@ -16,7 +16,7 @@ Ibland var jag långsamt för att jag behövde lite tid att greppa konsekvensern
 
 Det fanns andra saker jag kunde ha snabbat upp, eller tagit andra beslut, men de får vi diskutera senare om det finns intresse eftersom jag inte vill spoila.
 
-Har ni några tankar här? Upplevdes det som långsamt? Kändes som om Heinz satt och väntade på att få börja i alla fall.
+Har ni några tankar här? Upplevdes det som långsamt? Kändes som om Heinz satt och väntade på att få börja spela i alla fall.
 
 
 
