@@ -159,7 +159,7 @@ Ibland vill man slå så högt som möjligt under ens stat (Pendragon style! :D)
 
 De erkänner ju själva i senaste paragrafen att det blir ohållbart mycket matte!
 
-Här är ett annat barockt exempel som slutar med att SL (the Warden) bara skiter i reglerna!:
+Här är ett annat barockt exempel (från sid 25) som slutar med att SL (the Warden) bara skiter i reglerna!:
 
 > Example: Abel has 6 Stress and is really worried about making it through the next few days without panicking. The next time the crew takes a rest he decides to try and relieve some of his Stress. His Fear Save is 35, and luckily one of the scientists on the crew has Psychology as a Skill, and succesfully makes an Intellect Check (Psychology), giving Abel Advantage on his Save. Unfortunately, Marlowe, the resident android, is going to keep watch while the rest of the crew sleeps, and Fear Saves made in the presence of androids are at Disadvantage. You can’t have Disadvantage and Advantage at the same time, so they cancel out. Abel really want his Stress to come down, so he takes an automed which temporarily raises his Fear Save by 10% (for a total of 45). He rolls his Fear Save, a 44! Unfortunately, this isn’t more than 10 points lower than his Save, so Abel would normally be awarded no respite. The Warden rules that since this was a Critical Success he should get something and so allows Abel to remove 1 point of Stress.
 
