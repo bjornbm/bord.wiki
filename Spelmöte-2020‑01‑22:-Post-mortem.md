@@ -166,7 +166,7 @@ Här är ett annat barockt exempel som slutar med att SL (the Warden) bara skite
 
 ## Combat
 
-Några citat om från rescensioner och spelrapporter:
+Några citat från rescensioner och spelrapporter:
 
 https://www.reddit.com/r/mothershiprpg/comments/erltsv/i_enjoy_rolling_dice_as_much_as_the_next_guy/
 
