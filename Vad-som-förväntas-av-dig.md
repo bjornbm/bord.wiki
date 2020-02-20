@@ -14,7 +14,7 @@
 
 *   Du får själv välja om du vill tala om din karaktär i första person (”jag”) eller tredje person (”hen”). Det ”rätta” är det som du är bekväm med.
 
-*   Vi är försiktiga med följande teman i spelet och använder/porträtterar dem bara när det är relevant och med god smak. Vänligen påtala när jag (SL) upvisar dåligt omdöme i detta! Om någon vi bordet undanbeder något av dem respekterar vi det.
+*   Vi är försiktiga med följande teman i spelet och använder/porträtterar dem bara när det är relevant och med god smak. Vänligen påtala när jag (SL) upvisar dåligt omdöme i detta! Om någon vid bordet undanbeder något ämne så respekterar vi det.
     -   Sexuellt våld och förtyck
     -   Rasism
     -   Sexism
