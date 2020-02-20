@@ -10,7 +10,7 @@
 
 *   Ni förväntas vilja ”vinna” i bemärkelsen att överleva, klara uppdraget, förbättras, och hitta skattar och bättre utrusning. **Ni förväntas samarbeta** och hålla ögonen på bollen snarare än skapa drama. Söndring och förräderier i alla ära men spar det till ett annat bord. Är du sådan som gillar att smyga iväg från resten av gruppen för att få egentid med SL och känna dig speciell och utvald så är det nog inte heller rätt bord.
 
-*   Vi skiljer inte på [det som du (spelaren) säger och det som din rollperson säger](https://theangrygm.com/through-a-glass-darkly-ic-ooc-and-the-myth-of-playercharacter-seperation/), utan antar att allt du (spelaren) säger också uttrycks av din rollperson i någon form anpassad till henom och spelvärden. Vi oroar oss heller inte för [meta-spelande](https://theangrygm.com/dear-gms-metagaming-is-your-fault/) utan du får använda de kunskaper du har (förutsatt att du inte läst de äventyr eller moduler vi spelar).
+*   Vi skiljer inte på [det som du (spelaren) säger och det som din rollperson säger](https://theangrygm.com/through-a-glass-darkly-ic-ooc-and-the-myth-of-playercharacter-seperation/), utan antar att allt du (spelaren) säger också uttrycks av din rollperson i någon form anpassad till henom och spelvärden. Beskrivningar av vad din karaktär gör och frågor till SL är undantagna. Vi oroar oss heller inte för [meta-spelande](https://theangrygm.com/dear-gms-metagaming-is-your-fault/) utan du får använda de kunskaper du har (förutsatt att du inte läst de äventyr eller moduler vi spelar).
 
 *   Du får själv välja om du vill tala om din karaktär i första person (”jag”) eller tredje person (”hen”). Det ”rätta” är det som du är bekväm med.
 
