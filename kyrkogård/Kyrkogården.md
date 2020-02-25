@@ -10,7 +10,7 @@
 
 6.  Hyrsvärdet Sigil paralyserades av ett krälande monster i den [[thraciska underjorden|Spelmöte 2019‑10‑21: Krönika]], varpå ett återuppväckt skelett slet strupen av den försvarslöse kämpen. Hans kropp övergavs i det underjordiska bårhus (passande nog?) där han dog medan hans vänner flydde för sina liv.
 
-7.  Hyrsvärdet Arnora höggs ner av djurmän i den [[thraciska underjorden|Spelmöte 2019‑11‑28: Krönika]], hennes liv spilt av hennes arbetsgivares övermod och oförsiktighet. Arnoras kropp lämnades att ruttna tillsammans med hennes banemäns.
+7.  Hyrsvärdet Arnora höggs ner av djurmän i den [[thraciska underjorden|Spelmöte 2019‑10‑28: Krönika]], hennes liv spilt av hennes arbetsgivares övermod och oförsiktighet. Arnoras kropp lämnades att ruttna tillsammans med hennes banemäns.
 
 8.  Följeslagaren Lraphis snärjdes av en blöt tentakel i den [[thraciska underjorden|Spelmöte 2019‑11‑18: Krönika]] och kramades till döds innan hans vänner hann undsätta honom.
 
