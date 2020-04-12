@@ -97,7 +97,7 @@ Use religious sentiments as a key to direct an NPC behavior mostly when followin
 
 ## Nobility
 
-It’s not about pure blood anymore: there are merchants as wealthy as any noble, or even richer than kings. It’s not about valor anymore<!--: a musket can take out a knight in armor from a distance, with no shame-->. It’s not about raising the commoners to arms: an army of professional mercenaries will make short work of them. It’s not about owning the rights to the land: The Wild (”vildan”) is the real lord here. Nobles begin to sense the decline of their caste. While a few smart ones will use their privileges to transform their families into something modern, most of them cling to their former glories with pride, disgust for the current times, and stupidity.
+It’s not about pure blood anymore: there are merchants as wealthy as any noble, or even richer than kings. It’s not about valor anymore: a crossbow <!--musket--> can take out a knight in armor from a distance, with no shame-->. It’s not about raising the commoners to arms: an army of professional mercenaries will make short work of them. It’s not about owning the rights to the land: The Wild (”vildan”) is the real lord here. Nobles begin to sense the decline of their caste. While a few smart ones will use their privileges to transform their families into something modern, most of them cling to their former glories with pride, disgust for the current times, and stupidity.
 
 Think of:
 
