@@ -16,6 +16,10 @@ Religion still dictates what’s right and what’s wrong, and fire burns hereti
 
 For The Wild (”vildan”) is just out there: beyond the walls of our cities, a few miles into the woods; just out of our village, sneaking into our fields, preying on our cattle and on our own blood, are the monsters. And demons, demons are after our poor souls; they’re born in the darkest nights, they are a shade of the devil, fragments of an evil spirit that poisons the Earth. This is how monsters are born: demons twist and corrupt nature, they consume faith, they destroy order, and bring along the chaos.
 
+<!-- Issue III page 10 -->
+<!--
+> The Wild is not what’s left over of savage territories: The Wild is the natural state of things and the human settlements are the exception. In a sense, even though you play in what appears to be a medieval Europe, think of it somehow as a frontier, as the Wild West, as an immense continent yet to be claimed by the human race.
+-->
 
 # The Black Dogs (”byrackorna”?)
 
@@ -33,6 +37,7 @@ But these warriors still have an aura of authority about them, even if they carr
 
 They fight monsters to protect humans, while humans often despise them and the Church occasionally hunts them as heretics. In their fight against monsters, they often discover that the real monster is the human, and that the only way to obtain peace is through balance, rather than through war.
 
+
 ## Authority
 
 The Black Dogs are an informal organization without a single leader. There is a council of older members, typically numbering ten to twelve, deliberating on the most politically relevant matters.
@@ -46,6 +51,19 @@ The general population, while certainly not daring to show appreciation, clearly
 It’s not uncommon for the regular population to seek - in public or in secret - the help of the Black Dogs for solving their troubles, be it personal trouble, about their family, or community.
 
 Occasionally, nobles or royalty may hire them in secret to do business they consider dirty, but want done without too much fuss. The Black Dogs sometimes accept these offers, for profit or because they serve a more noble purpose in the greater scheme of things.
+
+## Code of Conduct
+
+<!-- Issue II page 14 -->
+
+The Black Dogs are not mercenaries, although they often act as such and can solve problems with force. They work for commoners and nobles alike, and demand a fair price. They are not adventurers, but they always have their personal gain in mind, and often prefer to survive a defeat than die in victory. They are not martyrs nor saints, not philosophers nor priests: yet they obey a code of conduct and sometimes are capable of great sacrifice. They know more than most people and have a way to judge and bring justice that seems fair compared to local tribunals and common laws. They are also known to pass moral judgment, often in forms which are in conflict with the standard doctrine of the church.
+
+These are your characters. They are a group that stands aside, they are peculiar, and in this form they are ready and willing to enter most of the adventures.
+
+This is a draft of the Black Dogs' code of conduct:
+
+> In this order, fight against demons, monsters, outstandingly evil humans.
+> In this fashion, protect: innocents and children, working commoners, humanity in general.
 
 
 # Setting Summary

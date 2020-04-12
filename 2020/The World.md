@@ -2,7 +2,8 @@
 
 <!-- Issue II page 9+ -->
 
-Black Dogs games take place in the Europe of late medieval times, only darker and grittier than our real world. It’s a medieval Europe where mythical creatures and magic exist; and their influence on human history was for the worse.
+<!--Black Dogs games-->The game take place in the Europe of late medieval times, only darker and grittier than our real world. It’s a medieval Europe where mythical creatures and magic exist; and their influence on human history was for the worse.
+
 
 ## Mountains
 
@@ -17,7 +18,8 @@ Think of:
 * Ice and snow 
 * Rain
 * Winter
- 
+
+
 ## Lands
  
 Throughout the rest of the continent, center and north, the land is flat, although hills are common and often used as location for a castle, a tower, a church, or a cemetery. The land is fertile and the climate is favorable enough, although summers are hotter than you’d like, and winters colder and longer year after year, as if something was suddenly wrong with the weather. There are plenty of rivers, many large enough for barges and boats to navigate and use for travel and commerce. There is a large network of ancient imperial roads still in decent condition that can be used to move around the main cities, but nobody is taking care of those roads and they’re going to fall apart, eventually.
@@ -29,6 +31,7 @@ Think of:
 * Rivers
 * Ancient roads
 * Weather
+
 
 ## Woods
 
@@ -159,12 +162,12 @@ When making an NPC, consider this list of possible professions as inspiration:
 * Thief
 * Vagabond
 
-
+<!--
 # Why the Black Dogs?
 
 The Black Dogs are not mercenaries, although they often act as such and can solve problems with force. They work for commoners and nobles alike, and demand a fair price. They are not adventurers, but they always have their personal gain in mind, and often prefer to survive a defeat than die in victory. They are not martyrs nor saints, not philosophers nor priests: yet they obey a code of conduct and sometimes are capable of great sacrifice. They know more than most people and have a way to judge and bring justice that seems fair compared to local tribunals and common laws. They are also known to pass moral judgment, often in forms which are in conflict with the standard doctrine of the church.
 
-These are your characters<!--; and your players-->. They are a group that stands aside, they are peculiar, and in this form they are ready and willing to enter most of the adventures.
+These are your characters; and your players. They are a group that stands aside, they are peculiar, and in this form they are ready and willing to enter most of the adventures.
 
 Think of:
 
@@ -181,6 +184,7 @@ This is a draft of the Black Dogs code of conduct:
 > In this order, fight against demons, monsters, outstandingly evil humans.
 > In this fashion, protect: innocents and children, working commoners, humanity in general.
 
-<!--Share this code with your players, and discuss it if needed.
+Share this code with your players, and discuss it if needed.
 If you feel this doesn’t suit your group’s attitude, tune it, as much as you need. Keep it simple: it should be something that you can fit on an index card and keep on the table.
-Please don’t make a code for “other” Black Dogs and then play a group of exceptions to the exception; your characters should be the only Black Dogs in play (no Black Dogs NPCs).-->
+Please don’t make a code for “other” Black Dogs and then play a group of exceptions to the exception; your characters should be the only Black Dogs in play (no Black Dogs NPCs).
+-->
