@@ -1,3 +1,32 @@
+# Setting Summary
+
+* Medieval, but late medieval: there are few large cities, luxuries, long distance travel<!--, and reliable fire weapons-->
+
+* There is a hunger for progress and nostalgia for the lost Empire (Romarriket) that came before, but the Dark Age period is ending, right now
+
+* There are politics and knighthood, emerging kingdoms and warlords, powerful bishops and an omnipresent church
+
+* Just outside the major cities, it’s still hardcore medieval: it’s feudal, harsh and dirty, cold and violent, grit and mud
+
+* There are small remote communities, that fall 200 or more years behind compared to cities
+
+* There is <!--print, there is--> medicine, there is knowledge; but there is still more faith in religion and superstition
+
+* Often, there is a common and reasonable law protecting the weakest to some extent
+
+* The strongest always has away around such laws (via politics, corruption, violence, nobility, magic, and so on)
+
+* The Wild (”vildan”) is just out there: it’s more dangerous and bigger than any human kingdom and it is <!--really--> full of monsters
+
+* The Wild (”vildan”) also holds the remains of the ancient Empire: its treasures and knowledge, its wicked dark magic
+
+* And demons are out there too; and they always find their way into a weak human heart
+
+* The Black Dogs (”byrackorna”) fight monsters to protect humans.
+
+* The Black Dogs (”byrackorna”) are not always respected but almost surely needed; not always obeyed but often feared
+
+
 # About the Setting
 
 <!-- Issue I page 9+ -->
@@ -23,7 +52,7 @@ For The Wild (”vildan”) is just out there: beyond the walls of our cities, a
 
 # The Black Dogs (”byrackorna”?)
 
-Only the wicked Black Dogs can save us. And even if we despise them, we must trust in them. The Black Dogs are an informal organization of warriors and rogues, sorcerers and clerics, originally created by the Church to fight against witchcraft. The original order of the Black Dogs - comprised of fighting monks - was disbanded over a century ago, accused by the Church of corruption, use of black magic and unholy methods, and of consorting with the witches more often than fighting them.
+Only the wicked Black Dogs (”byrackorna”) can save us. And even if we despise them, we must trust in them. The Black Dogs are an informal organization of warriors and rogues, sorcerers and clerics, originally created by the Church to fight against witchcraft. The original order of the Black Dogs - comprised of fighting monks - was disbanded over a century ago, accused by the Church of corruption, use of black magic and unholy methods, and of consorting with the witches more often than fighting them.
 
 In fact, Black Dogs have traditionally fought supernatural monsters and perilous beasts, which are far more common than the Church recognizes, and clearly a more present danger for humankind than the rare witch. The witches, by the way, are valid allies more often than enemies.
 
@@ -65,29 +94,3 @@ This is a draft of the Black Dogs' code of conduct:
 > In this order, fight against demons, monsters, outstandingly evil humans.
 > In this fashion, protect: innocents and children, working commoners, humanity in general.
 
-
-# Setting Summary
-
-* Medieval, but late medieval: there are few large cities, luxuries, long distance travel<!--, and reliable fire weapons-->
-
-* There is a hunger for progress and nostalgia for the lost Empire that came before (Romarriket), but the Dark Age period is ending, right now
-
-* There are politics and knighthood, emerging kingdoms and warlords, powerful bishops and an omnipresent church
-
-* Just outside the major cities, it’s still hardcore medieval: it’s feudal, harsh and dirty, cold and violent, grit and mud
-
-* There are small remote communities, that fall 200 or more years behind compared to cities
-
-* There is <!--print, there is--> medicine, there is knowledge; but there is still more faith in religion and superstition
-
-* Often, there is a common and reasonable law protecting the weakest to some extent
-
-* The strongest always has away around such laws (via politics, corruption, violence, nobility, magic, and so on)
-
-* The Wild (”vildan”) is just out there: it’s more dangerous and bigger than any human kingdom and it is <!--really--> full of monsters
-
-* The Wild (”vildan”) also holds the remains of the ancient Empire: its treasures and knowledge, its wicked dark magic
-
-* And demons are out there too; and they always find their way into a weak human heart
-
-* The Black Dogs (”byrackorna”?) are not always respected but almost surely needed; not always obeyed but often feared
