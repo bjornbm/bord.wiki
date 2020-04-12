@@ -1,5 +1,7 @@
 # About the Setting
 
+<!-- Issue I page 9+ -->
+
 Think of Europe in a <!--very--> late medieval time: there’s a new expansion and a growing economy; a new sense of wonder and discovery; and the feeling that even if there is not going to be an empire, ever again, the single nations and city-states will provide safety and prosperity.
 
 ## A world divided
