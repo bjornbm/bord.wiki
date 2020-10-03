@@ -45,4 +45,4 @@ Appropå moral så kan ni nog inte räkna med att djurmännen någonsin kommer k
 
 Effekten med demon-statyn blev lite urvattnad av att Tim stod i elden. Kanske skulle jag ha beskrivit det hela för er separat, eller i alla fall vad Tyrax såg först och låtit det vara ovisst vad som hände med Tim (och vad han såg) under tiden. Oftast tycker jag inte det är tillräckligt intressant att hålla isär vad spelarna vet för att krångla med det, och litar på att ni agerar rimligt utefter vad eran RP vet, men i det här specifika fallet kunde det ha varit koolt nog att vara värt det.
 
-(Som motexempel så hade det inte varit värt besväret att undanhålla från Yris spelar vad som hände uppe på tempelgrunden utom synhåll för Yri.)
+(Som motexempel så hade det inte varit värt besväret att undanhålla från Yris spelare vad som hände uppe på tempelgrunden utom synhåll för Yri.)
