@@ -22,7 +22,7 @@ Väl i skattkammaren satte de facklor i fackelhållarna. Tim drog i spaken i gol
 
 Till deras besvikelse fanns bara björnens stinkande lya bortom skattkammare. De tog korridoren åt andra hållet där doften av död var påtaglig. Vid korridorens slut fann de en dubbeldörr och i ett hörn en hemlig dörr. Den hemliga dörren föreföll leda till jättegrävlingens stinkande näste och de bedömde att det inte var värt att gå dit.
 
-Bakom dubbeldörren ledde en trappa nedåt. Stanken av lik växte sig starkare och de kom ut i en väldig sal full av lik i olika stadier av förruttnelse som lagts i prydliga rader.
+Bakom dubbeldörren ledde en trappa nedåt. Stanken av död växte sig starkare och de kom ut i en väldig sal full av lik i olika stadier av förruttnelse som lagts i prydliga rader.
 
 När de klev in bland liken attackerades Garda av ett långt krälande monster som smugit runt dold av kropparna. Sigil och Elas rusande till hennes undsättning och högg och stack monstret, men den snärjde dem med tentakler från dess mun och paralyserade dem alla tre. Tim animerade (”återfuktade” som han själv kallar det) ett av liken som krossade krälarens huvud med den paralyserade [[Gardas morgonstjärna|Femte-expeditionen]].
 
