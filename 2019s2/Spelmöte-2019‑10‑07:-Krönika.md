@@ -21,7 +21,7 @@ De fortsatte över en underjordisk bäck och kom till en hög med skräp och en 
 
 Turak hörde en röst på andra sidan dörren beklaga sig över sin förlorade gral och rusade in ruskade om den förargade vätten. Hennes tama apa såg inte på detta med blida ögon och gav sig genast på Turak som var på håret att fällas i den korta men intensiva strid som utbröt. Tre vättar till anslöt sig till striden men flydde när de såg att både deras ledare och hennes apan dräpt. Tyrax jagade efter dem och fällde dem med svärd och pilar.
 
-Efter att ha plåstrat om Turak, vilat upp sig och plundrat vättarnas tillhåll så korsade de en underjordisk flod på vättarnas flotte. På andra sidan floden fanns en stor grottsal och vargarna numera tomma lya. I en nisch fann de en staty av den glömda gudinnan Balatu. Turak och Bryven brännde varsin fackla i offerskålen statyn håller. Förbannelsen Bryven [[ådrog sig i Thracien|Spelmöte 2019‑09‑16: Krönika]] lyftes.
+Efter att ha plåstrat om Turak, vilat upp sig och plundrat vättarnas tillhåll så korsade de en underjordisk flod på vättarnas flotte. På andra sidan floden fanns en stor grottsal och vargarnas numera tomma lya. I en nisch fann de en staty av den glömda gudinnan Balatu. Turak och Bryven brännde varsin fackla i offerskålen statyn håller. Förbannelsen Bryven [[ådrog sig i Thracien|Spelmöte 2019‑09‑16: Krönika]] lyftes.
 
 De fortsatte framåt och kom ut ur ”den högra gången” de undvikit tidigare och tog sig ut ur grottan. De förde med sig Tomas till hans husbonde Roshan, ”Gröna dungens väktare”, som var mycket tacksam och bjöd på mat och lät dem vila upp sig i hans stuga. Medan de var där gengäldade han deras tjänst genom att delge dem ett urval av hans ämbetes hemligheter.
 
